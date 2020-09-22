@@ -1,6 +1,6 @@
 9/22/20
 
-Created Engineering Notebook.
+Created Engineering Notebook, and created a Meeting Notes page.  Added notes from the meeting today.
 
 9/18/20
 
