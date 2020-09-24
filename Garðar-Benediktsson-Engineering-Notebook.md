@@ -1,1 +1,21 @@
-Date: 01.01.1900
+9/23/20
+Kept on working on connecting the Xcode project to our existing respo. Was able to connect them and commit to the branch.
+
+9/22/20
+Watched videos on Xcode basics. Also worked on the SRS
+
+9/19/20
+Looked into version control in Xcode and tried to connect a Xcode project to a Github respo. I was able to connect it to a new respo, but not an already existing one
+
+9/17/20
+Started looking into Xcode and watched videos on the basics
+
+9/16/20
+Downloaded and installed Xcode 
+
+9/15/20
+Added stories to PBL: "Have a user block phone numbers", "User Interface", and "iOS Base" epics, as well as all stories belonging to those.
+
+9/12/20
+Looked into ZenHub and how to set it all up
+
