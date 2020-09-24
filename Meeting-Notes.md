@@ -1,3 +1,16 @@
+**9/24/20 Sprint 1 Meeting Notes**
+
+* Gabi says every time there is a communication interaction, two-pop up surveys will be sent to gauge if it was a positive or negative communication, and how impactful the conversation was on a scale of 1-5.  This will be important feedback for the algorithm.
+
+     * Dr. Akbas says it's a great idea, but the pop-up surveys need to be used strategically.  It can't ask questions after every text/call, or the user will likely grow tired of that.  Maybe trigger the questions with a condition (such as if it's after a long back-and-forth text conversation with someone).
+
+* Remember this is version one for the SRS, so it will be improved upon.  Feedback Dr. Akbas gives will be what to include for the final version.  He cares more about the requirements and substance over formatting.
+
+* As far as grades go, make sure that feedback given after each submission is accounted for and included in the final submission for various documents, otherwise points may be docked.
+
+* Dr. Akbas says don't look at this SRS as an assignment, but rather as an overview of everything we want to have done/present at the end of the semester.  Don't include anything too vague, and don't promise too much.
+
+
 **9/22/20 Sprint 1 Meeting Notes**
 
 Vision Statement Notes:
