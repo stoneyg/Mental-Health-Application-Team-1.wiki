@@ -1,3 +1,9 @@
+9/27/20
+Worked on UI. Was able to display text and images on the screen. Watched more tutorials on Xcode.
+
+9/25/20
+Played around with Xcode and watched more tutorials
+
 9/23/20
 Kept on working on connecting the Xcode project to our existing respo. Was able to connect them and commit to the branch.
 
