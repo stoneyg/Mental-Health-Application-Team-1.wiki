@@ -4,6 +4,8 @@ Did more digging into Xcode/Swift, their distinction, and how to pull contact in
 
 NSContactsUsageDescription is what is called a Cocoa Key.  It must be included, and will handle automatically creating the pop-up/notification that prompts the user to allow the app access to the contact info on the device; until then all access is blocked.  Cocoa Keys, identified by the NS prefix, are used to specify the reason for why you need you application to be granted permission to access various services and other devices.  The string entered here is what will be displayed on the pop-up to the user when the device requests permission to access contacts.  These exist for many of the other libraries our app will need access to as well, so down the road I will be coming back here when other doing research and putting together permissions for the other services.  This key will need to be included in a Info.plist file, otherwise it will crash when trying to access the data.
 
+Added meeting notes.
+
 9/25/20
 
 Polished up remaining sections of the SRS V1 and helped submit the document to the repository.
