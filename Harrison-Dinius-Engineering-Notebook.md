@@ -1,3 +1,17 @@
+9/28/20
+
+Did more digging into Xcode/Swift, their distinction, and how to pull contact information from the user's contacts for use in an application.  I learned the distinction between Xcode and Swift (Xcode is the IDE and can _use_ Swift, which is the actual programming language).  Swift has functionality built into it for accessing Contacts information, no special API is needed.  Specifically, because we are only reading from Contacts and not editing it, the library is already optimized for thread-safe, read-only usage, which is good security-wise.  The Apple Developer website actually has sample code provided for navigating the Contacts framework, including fetching and formatting information pulled.  I also learned from it that as far as privacy/security goes, you must declare intent to access Contacts in the app through use of "NSContactsUsageDescription."
+
+NSContactsUsageDescription is what is called a Cocoa Key.  It must be included, and will handle automatically creating the pop-up/notification that prompts the user to allow the app access to the contact info on the device; until then all access is blocked.  Cocoa Keys, identified by the NS prefix, are used to specify the reason for why you need you application to be granted permission to access various services and other devices.  The string entered here is what will be displayed on the pop-up to the user when the device requests permission to access contacts.  These exist for many of the other libraries our app will need access to as well, so down the road I will be coming back here when other doing research and putting together permissions for the other services.  This key will need to be included in a Info.plist file, otherwise it will crash when trying to access the data.
+
+9/25/20
+
+Polished up remaining sections of the SRS V1 and helped submit the document to the repository.
+
+9/24/20
+
+Added meeting notes to wiki page.  Worked on more SRS documentation, specifically sections 3.7, 3.8, and 3.9.
+
 9/22/20
 
 Created Engineering Notebook, and created a Meeting Notes page.  Added notes from the meeting today.
