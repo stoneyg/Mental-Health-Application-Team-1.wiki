@@ -1,4 +1,4 @@
-**9/29/20***
+**9/29/20**
 
 * Team gave updates on research and learning Xcode, which is moving along at a steady pace.
 
