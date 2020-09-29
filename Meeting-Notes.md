@@ -1,3 +1,10 @@
+**9/29/20***
+
+* Team gave updates on research and learning Xcode, which is moving along at a steady pace.
+
+* The first sprint ends on Thursday, and with it is due both the SDS V1 and the Sprint Demo.  The team will be presenting progress made on the algorithm and data collection code, as well as mock-ups (and potentially non-functioning examples in Xcode) of what the UI will look like for the application by the end of the semester.
+
+
 **9/24/20 Sprint 1 Meeting Notes**
 
 * Gabi says every time there is a communication interaction, two-pop up surveys will be sent to gauge if it was a positive or negative communication, and how impactful the conversation was on a scale of 1-5.  This will be important feedback for the algorithm.
