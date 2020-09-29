@@ -1,4 +1,4 @@
-**9/29/20**
+**9/29/20 Sprint 1 Meeting Notes**
 
 * Team gave updates on research and learning Xcode, which is moving along at a steady pace.
 
