@@ -1,3 +1,14 @@
+**9/29/20 SDS V1 Meeting**
+
+* The group met to go over what portions of the SDS need to be completed for the V1 submission.  Sections 1.2 and 3 were determined to be necessary for the submission.  Mock-ups were created and approved by the team for the different UI views that will be needed for the product to be presented at the end of the semester.
+
+* Assumptions being made (in order for the product to work as intended):
+     * User has an iPhone updated to the latest version (or a specific version)
+     * User is communicating with at least 20 people
+     * User communication is occurring on a daily basis
+
+* The team will reconvene tomorrow (9/29) at 18:00 to work on the Spring 1 Demo.
+
 **9/29/20 Sprint 1 Meeting Notes**
 
 * Team gave updates on research and learning Xcode, which is moving along at a steady pace.
