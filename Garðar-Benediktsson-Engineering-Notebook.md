@@ -1,3 +1,9 @@
+9/30/20
+Put the final touch on the UI we wanted to show in our Sprint 1 demo.
+
+9/29/20
+Kept on working on the app UI on Xcode and watched more tutorials.
+
 9/27/20
 Worked on UI. Was able to display text and images on the screen. Watched more tutorials on Xcode.
 
