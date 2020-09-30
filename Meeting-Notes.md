@@ -1,3 +1,12 @@
+**9/30/2020 SDS & Sprint 1 Demo Meeting**
+
+* The group went over the mockup User Interface diagrams that were draw up in the last meeting for the SDS document. 
+
+* Gardar presented a new application concept design. 
+
+* Decided what was going to be presented for Sprint Demo 1. The demo will go over four different sections: User Interface designs, algorithm research, a solution to user permissions, and an update on documentation. 
+
+
 **9/29/20 SDS V1 Meeting**
 
 * The group met to go over what portions of the SDS need to be completed for the V1 submission.  Sections 1.2 and 3 were determined to be necessary for the submission.  Mock-ups were created and approved by the team for the different UI views that will be needed for the product to be presented at the end of the semester.
