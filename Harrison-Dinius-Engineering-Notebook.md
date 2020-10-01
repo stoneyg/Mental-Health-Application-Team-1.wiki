@@ -1,6 +1,6 @@
 10/1/20
 
-Filled out section 1.2 of SDS V1, and submitted the document to the repo.
+Filled out section 1.2 of SDS V1, and submitted the document to the repo. Adding meeting notes for the Sprint 1 Demo.
 
 9/28/20
 
