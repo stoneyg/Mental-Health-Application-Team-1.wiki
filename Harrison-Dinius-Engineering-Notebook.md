@@ -1,3 +1,7 @@
+10/1/20
+
+Filled out section 1.2 of SDS V1, and submitted the document to the repo.
+
 9/28/20
 
 Did more digging into Xcode/Swift, their distinction, and how to pull contact information from the user's contacts for use in an application.  I learned the distinction between Xcode and Swift (Xcode is the IDE and can _use_ Swift, which is the actual programming language).  Swift has functionality built into it for accessing Contacts information, no special API is needed.  Specifically, because we are only reading from Contacts and not editing it, the library is already optimized for thread-safe, read-only usage, which is good security-wise.  The Apple Developer website actually has sample code provided for navigating the Contacts framework, including fetching and formatting information pulled.  I also learned from it that as far as privacy/security goes, you must declare intent to access Contacts in the app through use of "NSContactsUsageDescription."
