@@ -1,11 +1,19 @@
-**9/30/2020 SDS & Sprint 1 Demo Meeting**
+**10/1/20 Sprint 1 Demo**
+
+* Dr. Akbas wants us to have a functioning product, even if it does not fulfil all of the goals of the project, by the end of the second sprint.  Next Tuesday he would like to discuss what decisions we have actually made and what we will present to him for the Sprint 2 Demo.  What we showed here is good, but he wants (for example) clicking the buttons to do something like collect some data, and then have a basic (even if incorrect) algorithm implemented to perform some calculations with that data.
+
+* He also wants to see more elaboration on the functions of the app as Helping Hand and helping the user, for example how the circles will be utilized.  Notifications when a user falls out of a circle, notification when you haven't contacted someone in your circle in a while, etc.
+
+* We need to plan out what the equation will actually look like and use, rather than the more abstract plans we have for it so far.  Ultimately, we need to have a functioning prototype to show him for the Sprint 2 Demo.
+
+
+**9/30/2020 SDS & Sprint 1 Pre-Demo Meeting**
 
 * The group went over the mockup User Interface diagrams that were draw up in the last meeting for the SDS document. 
 
 * Gardar presented a new application concept design. 
 
 * Decided what was going to be presented for Sprint Demo 1. The demo will go over four different sections: User Interface designs, algorithm research, a solution to user permissions, and an update on documentation. 
-
 
 **9/29/20 SDS V1 Meeting**
 
