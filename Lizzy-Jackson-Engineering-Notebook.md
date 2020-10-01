@@ -15,3 +15,11 @@ What: Continued working on SRS to add in basic expected requirements of user, au
 Date: 9/24/2020
 Time: 1:45-2:20
 What: Finished working on efforts for version 1 of the SRS
+
+Date: 9/30/2020
+Time: 6:30-7:05
+What: Worked on Sprint 1 Demo PPT, Planned for SDD
+
+Date: 10/1/2020
+Time: 9:45-10:00
+What: Added in descriptions for graphics to SDD
