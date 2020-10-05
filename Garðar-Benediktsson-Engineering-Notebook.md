@@ -1,3 +1,6 @@
+10/04/20
+Sketched out how I would like to have the app look and how it should work. Wrote down my thoughts on what to put in the Sprint Backlog and what the viable product should look like for the Sprint Demo. We have a planned meeting tomorrow where we go over this together.
+
 9/30/20
 Put the final touch on the UI we wanted to show in our Sprint 1 demo.
 
