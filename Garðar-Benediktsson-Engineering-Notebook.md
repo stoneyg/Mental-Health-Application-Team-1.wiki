@@ -1,3 +1,6 @@
+10/05/20
+Wrote down some ideas and thoughts for the algorithm and discussed with the group.
+
 10/04/20
 Sketched out how I would like to have the app look and how it should work. Wrote down my thoughts on what to put in the Sprint Backlog and what the viable product should look like for the Sprint Demo. Also wrote down my thoughts on the algorithm (how we might calculate it and what factors come into play, and added in some stretch-goals to put into the algorithm). We have a planned meeting tomorrow where we go over this together.
 
