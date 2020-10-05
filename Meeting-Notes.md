@@ -1,6 +1,6 @@
 **10/1/20 Sprint 1 Demo**
 
-* Dr. Akbas wants us to have a functioning product, even if it does not fulfil all of the goals of the project, by the end of the second sprint.  Next Tuesday he would like to discuss what decisions we have actually made and what we will present to him for the Sprint 2 Demo.  What we showed here is good, but he wants (for example) clicking the buttons to do something like collect some data, and then have a basic (even if incorrect) algorithm implemented to perform some calculations with that data.
+* Dr. Akbas wants us to have a functioning product, even if it does not fulfill all of the goals of the project, by the end of the second sprint.  Next Tuesday he would like to discuss what decisions we have actually made and what we will present to him for the Sprint 2 Demo.  What we showed here is good, but he wants (for example) clicking the buttons to do something like collect some data, and then have a basic (even if incorrect) algorithm implemented to perform some calculations with that data.
 
 * He also wants to see more elaboration on the functions of the app as Helping Hand and helping the user, for example how the circles will be utilized.  Notifications when a user falls out of a circle, notification when you haven't contacted someone in your circle in a while, etc.
 
