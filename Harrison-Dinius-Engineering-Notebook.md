@@ -1,3 +1,7 @@
+10/5/20
+
+Added meeting notes for a Sprint 2 Pre-Planning meeting the group held.
+
 10/1/20
 
 Filled out section 1.2 of SDS V1, and submitted the document to the repo. Adding meeting notes for the Sprint 1 Demo.
