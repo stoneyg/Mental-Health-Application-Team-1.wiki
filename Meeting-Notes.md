@@ -1,4 +1,4 @@
-**10/06/2020 Daily Standup Meeting**
+**10/06/20 Sprint 2 Daily Standup Meeting**
 
 * Dr. Akbas wanted to know what we have planned to show for the end of Sprint 2. Dr. Akbas did ask we delegate someone to be the scrum master. This is because he wants someone to be looking over tasks and keeping track of things. He suggested that we can switch who is the scrum master. He asked that we write a scenario on explaining what the Sprint 2 demo will look like at the end of the sprint. 
 
@@ -18,6 +18,8 @@
 * The product the group defined the product we would like to present at the Spring 2 Demo, which will be presented to Dr. Akbas during the first official Sprint 2 meeting tomorrow.  The product will have a "Show Circle" button that when pressed, will activate the algorithm that pulls data (can be sample data stored in a spreadsheet potentially) and calculates the user's closest contacts, then prints their names on the screen.  We will discuss this with Dr. Akbas and build on it using any suggestions and questions/concerns he has.  Remember that the final goal for the project is to send notifications whenever someone drops to a lower circle/whenever a circle changes.
 
 * Some other potential stretch goal ideas were discussed, including volume level in calls, emoji use, and typing in all-caps.  Another feature we would like to implement either late in the semester, or next semester, is consideration of what time of year it is.  In the winter season, when depression is often at a high, contacts might drop into different circles more easily, and thus more notifications would be sent to keep in touch with them.
+
+***
 
 **10/1/20 Sprint 1 Demo**
 
