@@ -8,7 +8,7 @@
 * Harrison - Plan to start figuring out how to write code on how to pull contact list from a users phone. 
 * Gabrielle - Working on how to read a CSV file and parsing the data. 
 
-* We decided on using the daily standup meetings for discussing the algorithm and how we want to shape it. Dr. Akbas suggested that we can figure out a way to download the data from a previous time period to help get a general baseline for the algorithm. He also suggested we can allow the user to play with these weights as an option in the application so someone who is interested in doing research in this field can understand how the algorithm might work. 
+* We decided on using the daily standup meetings for discussing the algorithm and how we want to shape it. Dr. Akbas suggested that we can figure out a way to download the data from a previous time period to help get a general baseline for the algorithm. He also suggested we can allow the user to play with these weights as an option in the application so someone who is interested in doing research in this field can understand how the algorithm might work.  He is fine with the group focusing heavily on the algorithm this semester, so next semester as we continue to improve the app we can have the algorithm collect data in the background.
 
 **10/5/20 Sprint 2 Pre-Sprint Planning Meeting**
 
