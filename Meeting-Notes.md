@@ -1,3 +1,15 @@
+**10/06/2020 Daily Standup Meeting**
+
+* Dr. Akbas wanted to know what we have planned to show for the end of Sprint 2. Dr. Akbas did ask we delegate someone to be the scrum master. This is because he wants someone to be looking over tasks and keeping track of things. He suggested that we can switch who is the scrum master. He asked that we write a scenario on explaining what the Sprint 2 demo will look like at the end of the sprint. 
+
+* Lizzy - Working on software design.
+* Gardar - Working on implementing the algorithm in Xcode with Gabrielle and Gardar. 
+* Jason - Putting more thought on how the weights will shape the algorithm moving forward. 
+* Harrison - Plan to start figuring out how to write code on how to pull contact list from a users phone. 
+* Gabrielle - Working on how to read a CSV file and parsing the data. 
+
+* We decided on using the daily standup meetings for discussing the algorithm and how we want to shape it. Dr. Akbas suggested that we can figure out a way to download the data from a previous time period to help get a general baseline for the algorithm. He also suggested we can allow the user to play with these weights as an option in the application so someone who is interested in doing research in this field can understand how the algorithm might work. 
+
 **10/5/20 Sprint 2 Pre-Sprint Planning Meeting**
 
 * The entire group met to discuss what product we would like to deliver at the Spring 2 Demo, and furthered discussion on identifying what needs to be considered when building the algorithm.  The group ultimately determined that determining the trust level for any given contact will be comprised of two parts, one being the algorithm with a time component and the other an algorithm without the time component.  We came to this conclusion because while we think time is an important consideration for the purposes of this app, the people you trust most and that would occupy your inner circle(s) are not always people you are talking to on a frequent basis.  One of your parents may be among your most valued/trusted contacts, so just because you only talk to them once a week does not mean they are in a lower circle.
