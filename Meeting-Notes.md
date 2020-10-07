@@ -1,3 +1,7 @@
+**10/07/20 Sprint 2 PBL Refinement Meeting**
+
+* The team met to decide on which tasks needed to be accomplished for this sprint, and moved the corresponding stories into the Sprint 2 Backlog.  We also created the scenario for our Sprint 2 Demo, listing everything we intend to finish and showcase in the demo.
+
 **10/06/20 Sprint 2 Daily Standup Meeting**
 
 * Dr. Akbas wanted to know what we have planned to show for the end of Sprint 2. Dr. Akbas did ask we delegate someone to be the scrum master. This is because he wants someone to be looking over tasks and keeping track of things. He suggested that we can switch who is the scrum master. He asked that we write a scenario on explaining what the Sprint 2 demo will look like at the end of the sprint. 
