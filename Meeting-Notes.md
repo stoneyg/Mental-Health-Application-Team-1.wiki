@@ -1,3 +1,15 @@
+**10/08/2020 Sprint 2 Daily Standup Meeting**
+
+* Gardar - Trying to learn how to implement swift better. Moving forward, he said we will meet in the middle to connect the algorithm. 
+* Harrison - Started implementing the sample code on how to pull contact data. Moving forward, will run the sample code and will hopefully be able to pull 
+* Lizzy - Working of the software design.
+* Jason - Interested in what the different weights will be and looking into how we can make a more accurate decision on what the weights will be. 
+* Gabrielle - Stilling working through the video to learn how to use Xcode and Swift language. Moving forward, will hopefully have a the program reading from a CSV file. 
+
+* Akbas Notes On Scenario: He said this is great if we know what all the “vague”  terminology. For example, he wants to know what portions of the mock up design we are going to show that are actually functional. 
+
+* Akbas suggests that we start showing/coming up with tests. This can be bugs we find, coming up with tests/predictions of the algorithm that we believe will result from the program. 
+
 **10/07/20 Sprint 2 PBL Refinement Meeting**
 
 * The team met to decide on which tasks needed to be accomplished for this sprint, and moved the corresponding stories into the Sprint 2 Backlog.  We also created the scenario for our Sprint 2 Demo, listing everything we intend to finish and showcase in the demo.
