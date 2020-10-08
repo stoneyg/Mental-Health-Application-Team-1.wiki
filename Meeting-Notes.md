@@ -1,14 +1,14 @@
 **10/08/2020 Sprint 2 Daily Standup Meeting**
 
 * Gardar - Trying to learn how to implement swift better. Moving forward, he said we will meet in the middle to connect the algorithm. 
-* Harrison - Started implementing the sample code on how to pull contact data. Moving forward, will run the sample code and will hopefully be able to pull 
+* Harrison - Started implementing the sample code on how to pull contact data. Moving forward, will run the sample code and will hopefully be able to pull contacts.
 * Lizzy - Working of the software design.
 * Jason - Interested in what the different weights will be and looking into how we can make a more accurate decision on what the weights will be. 
 * Gabrielle - Stilling working through the video to learn how to use Xcode and Swift language. Moving forward, will hopefully have a the program reading from a CSV file. 
 
-* Akbas Notes On Scenario: He said this is great if we know what all the “vague”  terminology. For example, he wants to know what portions of the mock up design we are going to show that are actually functional. 
+* Akbas Notes On Scenario: He said this is great if we know what all the “vague”  terminology. For example, he wants to know what portions of the mock up design we are going to show that are actually functional.  Elaborate on algorithm weights and "user-friendly" UI.
 
-* Akbas suggests that we start showing/coming up with tests. This can be bugs we find, coming up with tests/predictions of the algorithm that we believe will result from the program. 
+* Akbas suggests that we start showing/coming up with tests. This can be bugs we find, coming up with tests/predictions of the algorithm that we believe will result from the program.  He doesn't need to see all of the errors produced and fixed, just proof testing is being done to the fullest extent possible.
 
 **10/07/20 Sprint 2 PBL Refinement Meeting**
 
