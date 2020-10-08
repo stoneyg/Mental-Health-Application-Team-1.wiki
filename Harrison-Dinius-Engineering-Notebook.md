@@ -1,6 +1,6 @@
 10/7/20
 
-Started a project in Xcode to begin learning how it works/how to use it.  Going to make a mock-up program that uses the sample code provided on the Apple Developer website for navigating the Contacts framework.  By the end of the week/weekend I hope gotten it running in some capacity, even if it's just code for pulling a single contact name.
+Started a project in Xcode to begin learning how it works/how to use it.  Going to make a mock-up program that uses the sample code provided on the Apple Developer website for navigating the Contacts framework.  By the end of the week/weekend I hope gotten it running in some capacity, even if it's just code for pulling a single contact name.  Also added meeting notes for a group meeting on the topic of organizing the Sprint 2 Backlog and creating the scenario for our Sprint 2 Demo.
 
 10/5/20
 
