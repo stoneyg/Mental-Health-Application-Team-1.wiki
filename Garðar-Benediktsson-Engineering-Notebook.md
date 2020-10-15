@@ -1,3 +1,12 @@
+10/14/20
+Was able to implement into our Xcode project functioning buttons
+
+10/11/20
+Kept on watching tutorials on the UI and event handling
+
+10/09/20
+Watched more tutorials on Xcode, including UI and event handling. 
+
 10/05/20
 Wrote down some ideas and thoughts for the algorithm and discussed with the group.
 
