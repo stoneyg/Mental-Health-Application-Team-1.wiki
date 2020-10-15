@@ -1,3 +1,17 @@
+**10/15/2020**
+
+* Gardar - Made buttons that are connected that they can do something. He is looking to finish doing 
+* Harrison - He can pull contacts from the phone. 
+* Lizzy - Will work on fine tuning the SRS and SDS document. 
+* Jason - Will work on the algorithm. 
+* Gabrielle Stoney - Was able to read from a CSV file. Will work on using this data to plug into the algorithm. 
+
+* Asked about the SDS and what design models are needed for the SDS document. 
+* Akbas suggested that if we have a problem with another student, we should work to fix the problem as soon as possible. 
+* Akbas said we should would to get an algorithm as soon as possible so that we can work to calibrate the algorithm better. **Make this a high priority. **
+
+
+
 **10/08/2020 Sprint 2 Daily Standup Meeting**
 
 * Gardar - Trying to learn how to implement swift better. Moving forward, he said we will meet in the middle to connect the algorithm. 
