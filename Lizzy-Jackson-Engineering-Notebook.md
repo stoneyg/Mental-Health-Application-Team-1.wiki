@@ -23,3 +23,7 @@ What: Worked on Sprint 1 Demo PPT, Planned for SDD
 Date: 10/1/2020
 Time: 9:45-10:00
 What: Added in descriptions for graphics to SDD
+
+Date: 10/20/2020
+Time: 3:00-3:15, 3:30-4:00
+What: Stand up meeting, discussed progress on current design (Scenarios & Data Flow). Began creating template for both
