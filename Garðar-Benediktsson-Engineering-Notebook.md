@@ -1,4 +1,10 @@
 
+**Outline for standup meeting on 10/20/20**
+* I kept on learning more about Xcode storyboards and the view controls
+* I was able to create 3 new view controls and connect them to the main view control
+* I created logic that displays the "contact" (just a value) from the user's circle.
+* I plan on having the ViewCircle view more complete so it makes some calculations and displays multiple values for the next Standup meeting.
+
 10/19/20
 Was able to create 3 new control views and connect them all to the main control view so the user is able to navigate between all the views.
 Also implemented logic for the app to display the "contact" (just a number for now) from the user's circle
