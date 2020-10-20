@@ -1,3 +1,7 @@
+10/20/20
+
+Standup Briefing: I have begun connecting the Xcode for pulling contacts from the phone to a UI so that it can make a list of all contacts on the phone for the user to look at.
+
 10/15/20
 
 The rough code project I have can now pull contact names from the user's phone.  It will likely need to be tweaked more before it can be integrated with the rest of the app.  I still need to figure out how to get it connected to UI, and from there I need to get it uploaded on it's on branch in the Github so I can help Gabi and/or Gardar with connecting it to the rest of the project.
