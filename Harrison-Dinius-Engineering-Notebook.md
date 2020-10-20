@@ -1,3 +1,11 @@
+10/15/20
+
+The rough code project I have can now pull contact names from the user's phone.  It will likely need to be tweaked more before it can be integrated with the rest of the app.  I still need to figure out how to get it connected to UI, and from there I need to get it uploaded on it's on branch in the Github so I can help Gabi and/or Gardar with connecting it to the rest of the project.
+
+10/12/20
+
+Continued development work on project.  Almost finished skeleton code for pulling contact names from the Phone's contact list.
+
 10/7/20
 
 Started a project in Xcode to begin learning how it works/how to use it.  Going to make a mock-up program that uses the sample code provided on the Apple Developer website for navigating the Contacts framework.  By the end of the week/weekend I hope gotten it running in some capacity, even if it's just code for pulling a single contact name.  Also added meeting notes for a group meeting on the topic of organizing the Sprint 2 Backlog and creating the scenario for our Sprint 2 Demo.
