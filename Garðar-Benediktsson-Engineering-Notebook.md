@@ -1,3 +1,11 @@
+
+10/19/20
+Was able to create 3 new control views and connect them all to the main control view so the user is able to navigate between all the views.
+Also implemented logic for the app to display the "contact" (just a number for now) from the user's circle
+
+10/18/20
+Began watching a new tutorial series about storyboards and control views in Xcode
+
 10/14/20
 Was able to implement into our Xcode project functioning buttons
 
