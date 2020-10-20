@@ -1,3 +1,15 @@
+**10/20/20 Sprint 2 Daily Standup Meeting**
+
+* Gardar - The app can switch between scenes/views
+* Lizzy - Start work on documentation diagrams
+* Gabi - More work on pulling data from CSV file and handling pulled data
+* Jason - Update engineering notebook and help Gabi with coding
+* Harrison - Adding UI to contact pulling; adjustments to make the method more flexible
+
+* Akbas told the group to stay on top of updating the engineering notebooks, which will be monitored more closely from here on out.
+* Start making preparations for the Sprint Demo, specifically integrating the code together
+* He said we can show him what we have so far on Tuesday so he can offer feedback for adjustments before the demo on Thursday
+
 **10/15/2020**
 
 * Gardar - Made buttons that are connected that they can do something. He is looking to finish doing 
@@ -9,7 +21,6 @@
 * Asked about the SDS and what design models are needed for the SDS document. 
 * Akbas suggested that if we have a problem with another student, we should work to fix the problem as soon as possible. 
 * Akbas said we should would to get an algorithm as soon as possible so that we can work to calibrate the algorithm better. **Make this a high priority. **
-
 
 
 **10/08/2020 Sprint 2 Daily Standup Meeting**
