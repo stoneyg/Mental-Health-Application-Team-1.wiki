@@ -1,6 +1,6 @@
 10/20/20
 
-Standup Briefing: I have begun connecting the Xcode for pulling contacts from the phone to a UI so that it can make a list of all contacts on the phone for the user to look at.
+Standup Briefing: I have begun connecting the Xcode for pulling contacts from the phone to a UI so that it can make a list of all contacts on the phone for the user to look at.  Updated Meeting Notes page.
 
 10/19/20
 
