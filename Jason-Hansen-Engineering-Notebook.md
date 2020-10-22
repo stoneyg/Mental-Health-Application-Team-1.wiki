@@ -37,29 +37,29 @@
      Possibly timestamps?
 
 **9/29/20 - SDS V1 Meeting**
-• Worked on dividing and finishing documentation
+* Worked on dividing and finishing documentation
 
 **9/29/20 - Standup meeting**
-• Learning and beginning simple Xcode projects
+* Learning and beginning simple Xcode projects
 
 **9/24/20- Standup meeting**
-• Research ways to send user surveys to gather data such as impact (originally planned to be after most interactions)
-• Closest Circle plan of ‘ranked’ people or ‘levels’ of trust
+* Research ways to send user surveys to gather data such as impact (originally planned to be after most interactions)
+* Closest Circle plan of ‘ranked’ people or ‘levels’ of trust
 Strong, Medium, Low (5, 15, 30)
 
 **9/22/20 - Standup meeting**
-• PBL/vision refinement and discussions
+* PBL/vision refinement and discussions
 
 **9/16/2020 – Meeting with Akbas**
-• Discussed research starters and overall plan for what decisions we need to make
-• Came up with some attribute ideas
+* Discussed research starters and overall plan for what decisions we need to make
+* Came up with some attribute ideas
      Positive and negative interactions
      Type of communication (Call, text, Facetime) with weight
      Call duration
      Emojis present in texts
 
 **9/15/2020 - Standup meeting**
-• Algorithm Research
+* Algorithm Research
      Researched social brain topic
      Used Journal http://jasss.soc.surrey.ac.uk/15/1/3.html
      Tested and researched java implementation of journal
