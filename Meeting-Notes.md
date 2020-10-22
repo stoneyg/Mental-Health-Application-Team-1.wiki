@@ -1,3 +1,15 @@
+**10/22/20 Spring 2 Daily Standup Meeting**
+
+* Gabi:  Begun preparations for an integration meeting to be held on Sunday
+* Gardar: Continued work on UI, the buttons have functionality now
+* Lizzy: Continued prep work for SDS diagrams
+* Jason: Downloaded work done from Github so far and begun familiarizing himself with it
+* Harrison: More work on contact pulling, will be finished for integration meeting
+
+* Dr. Akbas notes that he has no requirement for which iOS version the app must support, just that we need to state it in the SRS (ex: support for this version and up).
+* We should look into different coding standards (IEEE, privacy standards, etc.) because it is likely our code is following at least some established standard already, even if we are unaware of it.
+* Dr. Akbas would like to be able to download the app to his own iPad, but is okay if for this semester it is only usable on our computers/personal devices.  That can be something looked into for next semester.  If we do get to a point where we want to put it on the App Store, we need make sure the school is notified well in advance so the appropriate funds can be provided.
+
 **10/20/20 Sprint 2 Daily Standup Meeting**
 
 * Gardar - The app can switch between scenes/views
