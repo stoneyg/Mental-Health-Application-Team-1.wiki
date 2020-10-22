@@ -27,3 +27,7 @@ What: Added in descriptions for graphics to SDD
 Date: 10/20/2020
 Time: 3:00-3:15, 3:30-4:00
 What: Stand up meeting, discussed progress on current design (Scenarios & Data Flow). Began creating template for both
+
+Date: 10/21/2020
+Time: 4:15-5:00
+What: Reviewed Scenarios and Data flow from previous class to begin designs of system
