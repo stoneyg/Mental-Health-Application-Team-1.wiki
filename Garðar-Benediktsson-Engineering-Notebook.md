@@ -1,3 +1,8 @@
+**Outline for standup meeting on 10/22/20**
+* I watched a tutorial on Auto Constraints
+* Work on the app UI. Was able to make some calculation and display them when the circle button is clicked.
+* I plan on making the UI look more complete for the next standup meeting. 
+
 10/21/20
 Revisited the Auto Constraint tutorial on Xcode (31 min) to work on the new views. Kept on working on the new views to get closer to the desired design. 
 
