@@ -1,3 +1,11 @@
+10/22/20
+
+Standup Briefing: Not as much accomplished as I would have liked between today and Tuesday, just continued some work on the contacts project.  Tomorrow and this weekend, especially Sunday, I will have plenty of time to finish it up, connect what I have on a separate branch to the github, and then I will probably need to work with Gabi/Gardar to see how it might be connected to the rest of the project.
+
+10/21/20
+
+Spent an hour continuing work on contact pulling code.
+
 10/20/20
 
 Standup Briefing: I have begun connecting the Xcode for pulling contacts from the phone to a UI so that it can make a list of all contacts on the phone for the user to look at.  Updated Meeting Notes page.
