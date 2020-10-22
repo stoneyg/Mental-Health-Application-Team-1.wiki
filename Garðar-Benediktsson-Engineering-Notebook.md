@@ -1,3 +1,5 @@
+10/21/20
+Revisited the Auto Constraint tutorial on Xcode (31 min) to work on the new views. Kept on working on the new views to get closer to the desired design. 
 
 **Outline for standup meeting on 10/20/20**
 * I kept on learning more about Xcode storyboards and the view controls
