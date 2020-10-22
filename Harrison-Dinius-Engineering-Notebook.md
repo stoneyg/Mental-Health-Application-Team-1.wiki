@@ -1,6 +1,6 @@
 10/22/20
 
-Standup Briefing: Not as much accomplished as I would have liked between today and Tuesday, just continued some work on the contacts project.  Tomorrow and this weekend, especially Sunday, I will have plenty of time to finish it up, connect what I have on a separate branch to the github, and then I will probably need to work with Gabi/Gardar to see how it might be connected to the rest of the project.
+Standup Briefing: Not as much accomplished as I would have liked between today and Tuesday, just continued some work on the contacts project.  Tomorrow and this weekend, especially Sunday, I will have plenty of time to finish it up, connect what I have on a separate branch to the github, and then I will probably need to work with Gabi/Gardar to see how it might be connected to the rest of the project.  Updated Meeting Notes page.
 
 10/21/20
 
