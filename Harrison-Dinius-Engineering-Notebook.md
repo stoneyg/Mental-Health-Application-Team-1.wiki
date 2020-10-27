@@ -1,3 +1,11 @@
+10/26/20
+
+While trying to upload my code to a branch off main in the repo, I messed up and spent an hour and a half recovering/rebuilding my project files.  Team had a 30 minute meeting going over integration; plans have been made on who is doing what so that we will be comfortably ready for the demo on Thursday.
+
+10/23/20
+
+Spent two hours getting the code for pulling and displaying contacts polished up, and added comments as best I could to explain how it works.
+
 10/22/20
 
 Standup Briefing: Not as much accomplished as I would have liked between today and Tuesday, just continued some work on the contacts project.  Tomorrow and this weekend, especially Sunday, I will have plenty of time to finish it up, connect what I have on a separate branch to the github, and then I will probably need to work with Gabi/Gardar to see how it might be connected to the rest of the project.  Updated Meeting Notes page.
