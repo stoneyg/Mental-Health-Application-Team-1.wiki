@@ -1,5 +1,7 @@
 10/27/20
 
+Daily Standup Briefing: Finished work on basic contact pulling and displaying project code, now just need to help integrate into main project.
+
 Attended a team meeting to go over more Sprint 2 Demo preparations, spent a cumulative hour continuing to get my project on Github which is giving me way more trouble than it should (I sent my project files to Gardar separately), and started helping Gardar try and get my code integrated into the main project.  Updated meeting notes.
 
 10/26/20
