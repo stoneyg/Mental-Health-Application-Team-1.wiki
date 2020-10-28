@@ -1,4 +1,18 @@
-**10/22/20 Spring 2 Daily Standup Meeting**
+**10/27/20 Sprint 2 Demo Meeting 1**
+
+* Group met at 7 PM to go over final preparations for the Sprint 2 Demo.  Current plan is to have all code finished by the end of Wednesday at the latest, so there is time if needed Thursday morning to finish presentation.  Each group member identified what tasks they will be working on for the demo.
+
+**10/27/20 Sprint 2 Daily Standup Meeting**
+
+* Gabi: Finish fixing errors in algorithm code
+* Jason: Help fix algorithm code errors
+* Gardar: Help integrate others code into main project
+* Lizzy: Work on diagrams in documentation
+* Harrison: Help integrate contact pulling code into main project
+
+* Group is still confident it is on track for having everything ready to go for the Sprint 2 Demo.
+
+**10/22/20 Sprint 2 Daily Standup Meeting**
 
 * Gabi:  Begun preparations for an integration meeting to be held on Sunday
 * Gardar: Continued work on UI, the buttons have functionality now
