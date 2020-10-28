@@ -1,3 +1,7 @@
+10/28/20
+
+Continued work on making amendments to SRS documentation, addressing comments from Dr. Akbas and any other issues/concerns presented by the group.  That took about an hour.  Spent another hour and a half researching the Apple Developer Guidelines to address in the Applicable Standards section (1.2) of the SRS, as suggested by Dr. Akbas.  Participated in another team meeting to go over group progress before the demo tomorrow.
+
 10/27/20
 
 Daily Standup Briefing: Finished work on basic contact pulling and displaying project code, now just need to help integrate into main project.
