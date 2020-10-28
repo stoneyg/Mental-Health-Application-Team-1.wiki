@@ -1,3 +1,17 @@
+10/28/20
+* After looking around the internet and analyzing Harrison's code even more I was able to successfully implement Harrison's project into mine.
+
+10/27/20
+* Spent 3 hours trying to implement the code that Harrison had made. Was unsuccessful. My Xcode project just crashed, don't know why.
+
+**Outline for standup meeting on 10/27/20**
+* Mostly worked on organizing the following week and dividing who does what so we meet our goal for this sprint.
+* Kept on tweaking my part of the project.
+
+10/26/20
+* We had a meeting about dividing down the work. Looked over what the other members had. Started working on implementing Harrison's part.
+* Kept on tweaking my part.
+
 **Outline for standup meeting on 10/22/20**
 * I watched a tutorial on Auto Constraints
 * Work on the app UI. Was able to make some calculation and display them when the circle button is clicked.
