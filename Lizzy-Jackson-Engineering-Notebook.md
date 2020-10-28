@@ -31,3 +31,11 @@ What: Stand up meeting, discussed progress on current design (Scenarios & Data F
 Date: 10/21/2020
 Time: 4:15-5:00
 What: Reviewed Scenarios and Data flow from previous class to begin designs of system
+
+Date: 10/27/2020
+Time: 10:30-11:45
+What: Reviewing Data Flow Diagram and Scenarios for design of system
+
+Date: 10/28/2020
+Time: 1:30-4:00
+What: Create 1st Draft of Data Flow Diagram and Scenarios
