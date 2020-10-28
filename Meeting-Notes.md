@@ -1,4 +1,8 @@
-**10/27/20 Sprint 2 Demo Meeting 1**
+**10/28/20 Sprint 2 Demo Planning 2**
+
+* The group met at 4 PM to evaluate where members were at progress-wise with tasks assigned the previous day.  The remainder of the documentation tasks were divvied up, as most of it was finished at this point.  The code itself is all done, only integration (specifically the algorithm with the main project) remains.  The group is currently still tracking to have all necessary tasks finished and ready to present at the following day.
+
+**10/27/20 Sprint 2 Demo Planning 1**
 
 * Group met at 7 PM to go over final preparations for the Sprint 2 Demo.  Current plan is to have all code finished by the end of Wednesday at the latest, so there is time if needed Thursday morning to finish presentation.  Each group member identified what tasks they will be working on for the demo.
 
