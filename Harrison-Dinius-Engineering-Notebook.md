@@ -1,3 +1,7 @@
+10/27/20
+
+Attended a team meeting to go over more Sprint 2 Demo preparations, spent a cumulative hour continuing to get my project on Github which is giving me way more trouble than it should (I sent my project files to Gardar separately), and started helping Gardar try and get my code integrated into the main project.  Updated meeting notes.
+
 10/26/20
 
 While trying to upload my code to a branch off main in the repo, I messed up and spent an hour and a half recovering/rebuilding my project files.  Team had a 30 minute meeting going over integration; plans have been made on who is doing what so that we will be comfortably ready for the demo on Thursday.
