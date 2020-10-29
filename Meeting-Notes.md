@@ -1,3 +1,15 @@
+**10/29/20 Sprint 2 Demo**
+
+* Each team member contributed to the presentation and explained what they accomplished this sprint.
+
+Feedback:
+
+* We need to hold a team retrospective meeting to discuss what was done wrong and right in Sprint 2
+* We need to make sure we continue to mention what the overall goal of the app is; for example at the end of our presentation we should have discussed how this all comes back to the overall all goal of the app, and how it seeks to better the user's mental health
+     * For example, he is not saying treat this like a sales pitch, but treat Dr. Akbas and Juan as the customer, and not as professor and TA
+     * We need to strike a balance between technical details and the overall goal of the project
+* Ultimately he did say we are on the right track, and will discuss plans for Sprint 3 come next Tuesday.
+
 **10/28/20 Sprint 2 Demo Planning 2**
 
 * The group met at 4 PM to evaluate where members were at progress-wise with tasks assigned the previous day.  The remainder of the documentation tasks were divvied up, as most of it was finished at this point.  The code itself is all done, only integration (specifically the algorithm with the main project) remains.  The group is currently still tracking to have all necessary tasks finished and ready to present at the following day.
