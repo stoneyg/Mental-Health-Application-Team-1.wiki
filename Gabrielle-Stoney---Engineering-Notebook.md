@@ -1,34 +1,93 @@
 Gabrielle Stoney's Engineering Notebook. 
 
+**Outline for Standup Meeting/Sprint 2 Demo 10/25/2020**
+
+* Will have made a screen recorded video that shows the progress I have made. 
+* Updated the SRS and SDD documents with the software models made. 
+* Created PPT for Sprint 2 Demo and filled out my respective section with what I did and was able to complete in my demo. 
+
+**Preparations for Sprint 2 Demo 10/24/2020**
+
+* Discussed what was left to do.
+* I was still finishing the code on how to actually get the names and their trust values attached. 
+* Attempted but was unable to merge my code with Harrison's and Gardar. 
+
+**Outline for Standup Meeting 10/23/2020**
+
+* Working on making sense of the data pulled from CSV file. 
+* Working on software models.
+
+**Making Sense of Data 10/26/2020**
+
+* Worked on making sense of the data. 
+* Used data to plug values in for trust algorithm
+* Discussed with team on what we have left to do until Sprint 2 Demo
+* My tasks were to finish my code and finish my software models. 
+
 **Outline For Standup Meeting 10/22/2020**
 
 * Unable to complete much since last meeting. Will work on what I talked about last meeting. 
 
+**Pulled Data from CSV 10/21/2020** 
+
+* Was able to pull data from CSV. Looking at how the data was pulled and how to extract what is needed. 
+
 **Outline For Standup Meeting 10/20/2020**
 
-* Fixed CSV reading
-* Worked on pulling data from CSV file
+* Fixed CSV reading.
+* Worked on pulling data from CSV file.
 * Testing data that is pulled generates a proper list. 
+* Updated Meetings Notes. 
+
+**Updated Meeting Notes 10/15/2020**
+
+* Updated Meeting Notes.
+
+**Worked on Reading CSV File 10/13/2020**
+
+* Created my own sample data of file type CSV.
+* Created a way to read through a CSV file by breaking it down by rows and then columns. 
+
+**Update Meeting Notes 10/08/2020**
+
+* Update the general meeting notes.
+* Work through video of learning how to code in Xcode environment and use Swift language. 
+* Discussed refined algorithm with the group to look like this: Trust = (1)FOM*DOC + (1)Impact*Experience - (1)DFLC 
+
+**10/06/2020**
+
+* Discussed what software models needed for project with Elizabeth Jackson
+* Decided I would do Use Case, State Chart, and Class Diagrams. 
+
+**Team Discussion on Algorithm 10/05/2020**
+
+* Discuss what I know about algorithm.
+* Discuss what we see moving forward with the algorithm.
+* Decide on a trust algorithm involving something like this: trust = algorithm(without time component)  + algorithm(with time component).
+
+**Start Learning Swift/Xcode 10/04/2020**
+
+* Started watching video on how to code in Swift and use Xcode environment. 
 
 **Worked/Finished SRS 09/25/2020**
 
-* Finished SRS
+* Finished SRS.
 
 **Worked on SRS 09/24/2020**
 
-* Added requirements for the SRS from my section of the PBL
+* Added requirements for the SRS from my section of the PBL.
 
 **Refine PBL 09/22/2020**
 
-* Discussed/narrowed down things that need to be accomplished for Mental Health Application
+* Discussed/narrowed down things that need to be accomplished for Mental Health Application.
 
 **Update PBL 09/15/2020**
 
-* Added epic for algorithm research
-* Added epic for machine learning algorithm
-* Added epic for average tracker
-* Created a When2Meet to track when people are available 
+* Added epic for algorithm research.
+* Added epic for machine learning algorithm.
+* Added epic for average tracker.
+* Created a When2Meet to track when people are available. 
 
 **Discuss PBL 09/14/2020**
 
-* Discuss the PBL and what we envision for this project
+* Discuss the PBL and what we envision for this project.
