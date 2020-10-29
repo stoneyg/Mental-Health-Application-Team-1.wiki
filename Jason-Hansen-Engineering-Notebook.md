@@ -1,3 +1,10 @@
+**10/29/2020 - Sprint 2 Demo**  
+
+
+**10/27/2020 - Standup meeting**  
+* Help with errors in XCode
+* Found issue with file path after cloning algorithm github branch
+
 **10/22/2020 - Standup meeting**  
 * Roughly tested combining both github branches  
 
