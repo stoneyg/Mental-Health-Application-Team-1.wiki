@@ -1,3 +1,11 @@
+**11/02/2020 Sprint Retrospective**
+
+* We said that we should start earlier trying to get thing integrated, putting together presentations, and getting documentation together. 
+* For this, we decided that we should have everything "done" three days before the next demo which would be November 21st. This way we can make sure we look everything over together as a team instead of finishing things up until the demo itself. 
+* Created a new scenario list to send to Dr. Akbas for review. 
+* Will ask Dr. Akbas about whether or not it is okay to allocate certain items for next semester. 
+* Discussed what went well and what did not go as well during the last semester. 
+
 **10/29/20 Sprint 2 Demo**
 
 * Each team member contributed to the presentation and explained what they accomplished this sprint.
