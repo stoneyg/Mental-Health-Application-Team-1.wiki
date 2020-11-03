@@ -1,3 +1,9 @@
+**11/3/20 Sprint 3 Daily Standup Meeting**
+
+* 
+
+***
+
 **11/02/2020 Sprint Retrospective**
 
 * We said that we should start earlier trying to get thing integrated, putting together presentations, and getting documentation together. 
