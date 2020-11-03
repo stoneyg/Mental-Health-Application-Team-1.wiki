@@ -1,3 +1,7 @@
+11/3/20
+
+Daily Standup Briefing: After going over tasks with the group, we divided up work before our standup meeting with Dr. Akbas.  I will be working on implementing the block numbers feature (with Gardar), and pulling communication data (calls/texts/facetime).
+
 10/29/20
 
 We had our Sprint 2 Demo, in which I presented an overview of what was accomplished last sprint and what I accomplished this sprint.
