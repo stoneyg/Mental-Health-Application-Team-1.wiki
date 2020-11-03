@@ -1,3 +1,14 @@
+**Outline for standup meeting on 11/03/20**
+* Done some thinking for what we want for sprint 3 and the final product
+* Met with the team and laid out the plan for the sprint 3
+* Began looking for ideas on how to represent the weight change for the algorithm. 
+* Found a possible solution - SliderBar
+
+11/02/20
+* Started looking into how to easily change the weights for the algorithm in the app
+* Started looking at ideas and videos on it. 
+* Found a possible solution - SliderBar
+
 10/28/20
 * After looking around the internet and analyzing Harrison's code even more I was able to successfully implement Harrison's project into mine.
 
