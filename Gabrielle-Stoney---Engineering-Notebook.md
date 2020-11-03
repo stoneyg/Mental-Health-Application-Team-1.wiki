@@ -1,5 +1,16 @@
 Gabrielle Stoney's Engineering Notebook. 
 
+**Outline for Standup Demo 11/03/2020**
+
+* Held a sprint retrospective meeting. 
+* Will work on integrating my algorithm with Gardar and Harrison's code.  
+
+**Sprint Retrospective 11/02/2020**
+
+* Discusses what went well. We decided that we needed to dedicate more time to this project and decided to put deadlines on when we would like to have things done. 
+* We made a scenarios list and sent it to Dr. Akbas to get feedback about what he wants. 
+* Divided tasks for the next sprint. 
+
 **Outline for Standup Meeting/Sprint 2 Demo 10/25/2020**
 
 * Will have made a screen recorded video that shows the progress I have made. 
