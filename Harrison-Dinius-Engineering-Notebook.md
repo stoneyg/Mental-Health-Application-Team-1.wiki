@@ -1,3 +1,7 @@
+11/4/20
+
+Added meeting notes for the daily standup from yesterday.
+
 11/3/20
 
 Daily Standup Briefing: After going over tasks with the group, we divided up work before our standup meeting with Dr. Akbas.  I will be working on implementing the block numbers feature (with Gardar), and pulling communication data (calls/texts/facetime).
