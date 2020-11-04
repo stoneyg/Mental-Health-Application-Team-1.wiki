@@ -1,6 +1,9 @@
 **11/3/20 Sprint 3 Daily Standup Meeting**
 
-* 
+* In the presentation for Sprint 3 Demo, we do not need to group contributions individually/by name on each slide.  We can mention who did what but do not need to explicitly lay out the presentation like that.
+* There needs to be more focus on the algorithm this sprint in general, as well as in the final presentation.  The algorithm can always be furthered improved upon (tweaked/adjusted) in the next semester, but we need a strong foundation built.  Specifically, Dr. Akbas wants to see us define exactly what the algorithm will be able to do by the end of the sprint.
+* Building off that last point, Dr. Akbas would like us to clearly define our constraints so that we can establish a very clear path of what needs to be finished by the end of the semester.  For example, rather than promise a fully developed algorithm, specify exactly what the algorithm will be capable of doing.
+* Aside from those points of agreement, both Juan and Dr. Akbas were pleased with the presentation and Sprint 2 overall.  They want to see this final Sprint be the best of the semester.  The scenarios presented are good (just need constraints defined) and he will be happy to see them finished this Sprint.
 
 ***
 
