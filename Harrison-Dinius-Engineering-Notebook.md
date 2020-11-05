@@ -1,3 +1,7 @@
+11/5/20
+
+Daily Standup Briefing: I've begun research for the data collection of contact communication today, and I organized the Sprint 3 Backlog.  Also updated Meeting notes for the standup.
+
 11/4/20
 
 Added meeting notes for the daily standup from yesterday.  I also updated the Scrum board and set up the Sprint 3 Backlog for everyone based on the scenarios the group established in the previous couple of meetings.
