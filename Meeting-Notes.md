@@ -1,3 +1,13 @@
+**11/5/20 Sprint 3 Daily Standup Meeting**
+
+* Gardar and Jason: Have both started research on how sliders can be implemented for adjusting weights in the algorithm
+* Harrison: Organized Sprint 3 backlog, started research for pulling contact communication data
+* Gabi: Finish Sprint 2 work (algorithm implementation)
+* Lizzy: Finish up work on design documentation and start designs for code that has not been finished/written yet
+
+* Dr. Akbas says is would be great to have distinct groups that the contacts are divided into with the algorithm (assuming it is done well), but says it's okay if that gets done next semester instead.
+* The team will start working collectively on the Test Plan V1 over the weekend as it is due Tuesday.
+
 **11/3/20 Sprint 3 Daily Standup Meeting**
 
 * In the presentation for Sprint 3 Demo, we do not need to group contributions individually/by name on each slide.  We can mention who did what but do not need to explicitly lay out the presentation like that.
