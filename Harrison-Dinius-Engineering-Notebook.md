@@ -1,6 +1,6 @@
 11/4/20
 
-Added meeting notes for the daily standup from yesterday.
+Added meeting notes for the daily standup from yesterday.  I also updated the Scrum board and set up the Sprint 3 Backlog for everyone based on the scenarios the group established in the previous couple of meetings.
 
 11/3/20
 
