@@ -1,3 +1,7 @@
+**11/8/20 Test Plan V1 Meeting**
+
+* The group convened to work on the Test Plan V1 document, and the meeting lasted for a little over an hour.  Most of the sections of the document were completed.  Several smaller remaining sections were divvied up, and sections 4 and 5 (the main sections) are to be worked on by everyone in the group.  In these sections, the team members will fill out test cases for the requirements they created/worked on in the SRS.  Most of, if not all, of the work is planned to be completed by 6PM tomorrow, at which point the team shall reconvene to have a final look-over the document and make sure nothing else is forgotten before the document is submitted.
+
 **11/5/20 Sprint 3 Daily Standup Meeting**
 
 * Gardar and Jason: Have both started research on how sliders can be implemented for adjusting weights in the algorithm
