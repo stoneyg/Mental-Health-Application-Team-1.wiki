@@ -2,14 +2,10 @@
 
 **SDS Questions**
 
-* Section 4.1: if we do not have a hardware component, why do we need to include it? 
-** We should include and say: our product does not include a hardware component.
-* Section 4.3: why do we need to include this if we do not have any internal communication? 
-** This would cover the any communication between any methods. How is the data being flowed through the system as a whole. 
-* What do you meant by detailed explanations for our designs?
-** An explanation of all the components that are being used in the diagram so a reader has an understanding of what is being shown. 
-* For sections 5 and 6, could you give an example of how these might relate to our project/why we need to include them?
-** Include this section and say: the product does not include this component.
+* Section 4.1: if we do not have a hardware component, why do we need to include it? - We should include and say: our product does not include a hardware component.
+* Section 4.3: why do we need to include this if we do not have any internal communication? - This would cover the any communication between any methods. How is the data being flowed through the system as a whole. 
+* What do you meant by detailed explanations for our designs? - An explanation of all the components that are being used in the diagram so a reader has an understanding of what is being shown. 
+* For sections 5 and 6, could you give an example of how these might relate to our project/why we need to include them? - Include this section and say: the product does not include this component.
 
 **11/8/20 Test Plan V1 Meeting**
 
