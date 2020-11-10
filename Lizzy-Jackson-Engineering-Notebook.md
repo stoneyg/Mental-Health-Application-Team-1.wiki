@@ -24,26 +24,45 @@ Date: 10/1/2020
 Time: 9:45-10:00
 What: Added in descriptions for graphics to SDD
 
+Date: 10/13/2020
+Stand up meeting - briefed progress on SDS and review of previous sprint
+
+Date: 10/15/2020
+Stand up meeting - small progress on reviewing types of diagrams, seeing what needs to be completed for upcoming documents
+
 Date: 10/20/2020
 Time: 3:00-3:15, 3:30-4:00
 What: Stand up meeting, discussed progress on current design (Scenarios & Data Flow). Began creating template for both
 
-Date: 10/21/2020
+Date: 10/20/2020
 Time: 4:15-5:00
 What: Reviewed Scenarios and Data flow from previous class to begin designs of system
+Stand up briefing - Reviewing notes from previous class on scenarios, and data flow diagrams
 
 Date: 10/27/2020
 Time: 10:30-11:45
 What: Reviewing Data Flow Diagram and Scenarios for design of system
 
-Date: 10/28/2020
+Date: 10/27/2020
 Time: 1:30-4:00
-What: Create 1st Draft of Data Flow Diagram and Scenarios
+What: Stand up briefing - Created 1st Draft of Data Flow Diagram and Scenarios
 
 Date: 10/29/2020
 Time: 1:30-3:30
 What: Updated SRS, worked with team to prepare for Sprint Demo, reviewed SDS
+Stand up briefing - Sprint 2 Demo!
+
+Date: 11/03/2020
+Stand up briefing: review of previous sprint and how presentation went for Teams Sprint Demo, discussion of what needs to be done for Sprint 3
+
+Date: 11/05/2020
+Time: 2:15-3:15
+Stand up briefing - have not been able to make much progress since previous meeting (original Test plan due date, moved to 11/10
 
 Date: 11/09/2020
 Time: 6:00-6:40
-What: Met with team about Test Plan document, worked on finishing first draft
+What: Met with team about Test Plan document, worked on finishing first draft by adding specifications and requirements
+
+Date: 11/10/2020
+Time: 2:15-3:15
+Stand Up briefing, asked clarification on feedback on SDS for future editing and how to improve for next version
