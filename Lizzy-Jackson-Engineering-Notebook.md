@@ -39,3 +39,11 @@ What: Reviewing Data Flow Diagram and Scenarios for design of system
 Date: 10/28/2020
 Time: 1:30-4:00
 What: Create 1st Draft of Data Flow Diagram and Scenarios
+
+Date: 10/29/2020
+Time: 1:30-3:30
+What: Updated SRS, worked with team to prepare for Sprint Demo, reviewed SDS
+
+Date: 11/09/2020
+Time: 6:00-6:40
+What: Met with team about Test Plan document, worked on finishing first draft
