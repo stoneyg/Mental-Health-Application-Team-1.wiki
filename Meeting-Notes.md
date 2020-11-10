@@ -1,3 +1,16 @@
+**11/10/2020 Sprint 3 Standup Meeting**
+
+**SDS Questions**
+
+* Section 4.1: if we do not have a hardware component, why do we need to include it? 
+** We should include and say: our product does not include a hardware component.
+* Section 4.3: why do we need to include this if we do not have any internal communication? 
+** This would cover the any communication between any methods. How is the data being flowed through the system as a whole. 
+* What do you meant by detailed explanations for our designs?
+** An explanation of all the components that are being used in the diagram so a reader has an understanding of what is being shown. 
+* For sections 5 and 6, could you give an example of how these might relate to our project/why we need to include them?
+** Include this section and say: the product does not include this component.
+
 **11/8/20 Test Plan V1 Meeting**
 
 * The group convened to work on the Test Plan V1 document, and the meeting lasted for a little over an hour.  Most of the sections of the document were completed.  Several smaller remaining sections were divvied up, and sections 4 and 5 (the main sections) are to be worked on by everyone in the group.  In these sections, the team members will fill out test cases for the requirements they created/worked on in the SRS.  Most of, if not all, of the work is planned to be completed by 6PM tomorrow, at which point the team shall reconvene to have a final look-over the document and make sure nothing else is forgotten before the document is submitted.
