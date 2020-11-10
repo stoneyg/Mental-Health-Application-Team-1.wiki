@@ -2,7 +2,8 @@ Engineering Notebook to log Activity Related to Senior Design Project
 
 Date: 9/16/2020
 Time: 1:50-2:50
-What: Research of Apple API to find difference in texts, calls, and Facetime in code/application
+ * Research of Apple API to find difference in texts calls
+ * Facetime in code/application
 
 Date: 9/17/2020
 Time: 3:15-4:30
