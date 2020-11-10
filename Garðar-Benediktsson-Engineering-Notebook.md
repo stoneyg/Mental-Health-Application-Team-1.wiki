@@ -1,3 +1,21 @@
+**Outline for standup meeting on 11/10/20**
+* Worked on the Test Plan
+* Implemented the ScrollBar into the Xcode project
+* Looked into how notifications work in Xcode
+
+12/09/20
+* Did my part for the Test Plan. Also edited the format and made it look professional.
+* Started playing around with notifications in Xcode, did not go so well
+
+11/08/20
+* Implemented the SlideBar solution into the Xcode project for the weight adjusting
+* Met with the group and laid out the plan for the Test Plan
+* Watched another tutorial on notifications in Xcode (10mins)
+
+11/06/20
+* Tried to figure out how to create a triangle field that makes adjusting the three weights easy and visual. Was not successful. Will keep on looking
+* Started watching a tutorial on notifications in Xcode (25mins)
+
 **Outline for standup meeting on 11/03/20**
 * Done some thinking for what we want for sprint 3 and the final product
 * Met with the team and laid out the plan for the sprint 3
