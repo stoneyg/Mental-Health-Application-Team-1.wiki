@@ -1,3 +1,15 @@
+11/10/20
+
+Daily Standup Briefing: I have help contributed to the Test Plan V1, specifically with test cases and making risk assessments.  Also, on Sunday I spent some more time researching pulling communication data and I see that Apple is very particular about how that is done.  I have set aside plenty of time tomorrow, Wednesday, to properly research this and should have potential solutions ready for Thursday.
+
+11/9/20
+
+I finished up my portion of work on the Test Plan V1, as well as helping with Lizzy's test cases.  The team had another meeting to make some final decisions so the document would be completed and ready for submission tomorrow afternoon.
+
+11/8/20
+
+The team had it's first of two meetings to go over the Test Plan V1 submission.  I helped work on filling it out and added a summary to meeting notes.  I also spent half an hour really starting to dig into pulling communication data and as Jason had mentioned several weeks ago, it does seem Apple is very particular about how that data is pulled and handled and what can be done with it.  I've set aside several hours on Wednesday so that I can have a proper research session into solutions for this, and will hopefully come up with something.
+
 11/5/20
 
 Daily Standup Briefing: I've begun research for the data collection of contact communication today, and I organized the Sprint 3 Backlog.  Also updated Meeting notes for the standup.
