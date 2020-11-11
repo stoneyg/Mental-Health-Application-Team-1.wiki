@@ -86,6 +86,15 @@ Date: 11/10/2020
 Time: 2:15-3:15
  * Stand Up briefing, asked clarification on feedback on SDS for future editing and how to improve for next version
 
+Date: 11/11/2020
+Time: 3:30 - 5:45
+ * After feedback from SRS submission, added in all missing sections that was removed from template, modified them to clarify that there was either nothing to put in there or that it did not apply to our project
+ * Worked through comment placed in document by Juan and Dr. Akbas to edit what needed to be fixed including small grammatical errors and references for clarification [Sections edited: Human Factors Requirements; Introduction; Data Requirements]
+
+Date: 11/12/2020
+Time: 
+ * SDS editing planned for this day
+
 Date: 11/12/2020
 Time: 
  * Stand Up briefing:
