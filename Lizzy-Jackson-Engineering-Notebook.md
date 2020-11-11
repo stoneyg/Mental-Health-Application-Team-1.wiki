@@ -8,33 +8,47 @@ Time: 1:50-2:50
 Date: 9/17/2020
 Time: 3:15-4:30
  * Worked on SRS to put initial information in
+ * Deleted sections that did not apply to our specific group project
+ * Input description, team name, assumptions, stakeholders
 
 Date: 9/22/2020
 Time: 2:45-3:20
  * Continued working on SRS to add in basic expected requirements of user, audience, and application necessity
+ * Edited project description after small feedback
 
 Date: 9/24/2020
 Time: 1:45-2:20
  * Finished working on efforts for version 1 of the SRS
+ * Worked with team to input the requirements, each in their own table, for what we deemed we needed to make the app functional at at least the basic level
 
 Date: 9/30/2020
 Time: 6:30-7:05
  * Worked on Sprint 1 Demo PPT
- * Planned for SDD
+ * Added in the parts I completed this first sprint like working on the SRS, doing some research into how to decipher between call, Facetime, and Text
+ * Planned for SDD (What does it require, what do we need? How do we format it for our project?)
 
 Date: 10/1/2020
 Time: 9:45-10:00
  * Added in descriptions for graphics to SDD
+ * Graphics included initial plan of what screens should like when application it opened
+ * Descriptions give idea of what the functionality is
 
 Date: 10/13/2020
-Stand up meeting - briefed progress on SDS and review of previous sprint
+ * Stand up meeting - briefed progress on SDS and review of previous sprint
+Time: 3:30-4:17
+ * Spoke with team after about plans for new sprint, what to complete regarding documents and code, and how to present it next time
 
 Date: 10/15/2020
  * Stand up meeting - small progress on reviewing types of diagrams, seeing what needs to be completed for upcoming documents
 
+Date: 10/17/2020
+Time: 10:45-11:30
+ * Removed some faulty parts of SRS like Event Table, Stakeholders, and User & Human Factors requirements to better reflect what the customer wishes to see come of the application
+
 Date: 10/20/2020
 Time: 3:00-3:15, 3:30-4:00
  * Stand up meeting, discussed progress on current design (Scenarios & Data Flow). Began creating template for both
+ * First draft will be hand drawn, doing typed word document for scenarios
 
 Date: 10/20/2020
 Time: 4:15-5:00
@@ -47,7 +61,8 @@ Time: 10:30-11:45
 
 Date: 10/27/2020
 Time: 1:30-4:00
- * Stand up briefing - Created 1st Draft of Data Flow Diagram and Scenarios
+ * Stand up briefing - Completed 1st Draft of Data Flow Diagram and Scenarios
+ * Data flow diagram has level 0 and level 1 but needs to have more parts to level 1 for better understanding
 
 Date: 10/29/2020
 Time: 1:30-3:30
@@ -55,7 +70,7 @@ Time: 1:30-3:30
  * Stand up briefing - Sprint 2 Demo!
 
 Date: 11/03/2020
- * Stand up briefing: review of previous sprint and how presentation went for Teams Sprint Demo, discussion of what needs to be done for Sprint 3
+ * Stand up briefing - review of previous sprint and how presentation went for Teams Sprint Demo, discussion of what needs to be done for Sprint 3
 
 Date: 11/05/2020
 Time: 2:15-3:15
@@ -63,8 +78,9 @@ Time: 2:15-3:15
 
 Date: 11/09/2020
 Time: 6:00-6:40
- *  Met with team about Test Plan document
- * worked on finishing first draft by adding specifications and requirements
+ * Met with team about Test Plan document, input all of tests to flesh out the specifications put in intially by those who coded
+ * Worked on finishing first draft by adding specifications and requirements
+ * Specified what each test was doing for a specific requirement
 
 Date: 11/10/2020
 Time: 2:15-3:15
