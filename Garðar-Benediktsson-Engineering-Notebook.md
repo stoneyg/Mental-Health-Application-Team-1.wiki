@@ -1,9 +1,13 @@
+11/11/20
+* Watched even more videos on notifications (local and remote) (25 mins)
+* Added into the project that the system now asks permission to send notification
+
 **Outline for standup meeting on 11/10/20**
 * Worked on the Test Plan
 * Implemented the ScrollBar into the Xcode project
 * Looked into how notifications work in Xcode
 
-12/09/20
+11/09/20
 * Did my part for the Test Plan. Also edited the format and made it look professional.
 * Started playing around with notifications in Xcode, did not go so well
 
