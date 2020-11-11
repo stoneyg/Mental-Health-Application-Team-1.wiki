@@ -59,7 +59,7 @@ Date: 11/03/2020
 
 Date: 11/05/2020
 Time: 2:15-3:15
- * Stand up briefing - have not been able to make much progress since previous meeting (original Test plan due date, moved to 11/10
+ * Stand up briefing - have not been able to make much progress since previous meeting (original Test plan due date, moved to 11/10)
 
 Date: 11/09/2020
 Time: 6:00-6:40
@@ -69,3 +69,20 @@ Time: 6:00-6:40
 Date: 11/10/2020
 Time: 2:15-3:15
  * Stand Up briefing, asked clarification on feedback on SDS for future editing and how to improve for next version
+
+Date: 11/12/2020
+Time: 
+ * Stand Up briefing:
+
+Date: 11/17/2020
+Time: 
+ * Stand Up briefing:
+
+Date: 11/19/2020
+Time: 
+ * Stand Up briefing:
+
+Date: 11/24/2020
+Time: 
+ * Stand Up briefing:
+
