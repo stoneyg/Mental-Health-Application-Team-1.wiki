@@ -93,11 +93,15 @@ Time: 3:30 - 5:45
 
 Date: 11/12/2020
 Time: 
- * SDS editing planned for this day
+ * SDS editing:
 
 Date: 11/12/2020
 Time: 
  * Stand Up briefing: Modified SRS to reflect editing need from comments, added in reference to guidance on age requirements, removed name from sections, took out unnecessary point from dat requirements
+
+Date: 11/13/2020
+Time: 
+ * SDS editing planned for this day
 
 Date: 11/17/2020
 Time: 
