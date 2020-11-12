@@ -92,12 +92,13 @@ Time: 3:30 - 5:45
  * Worked through comment placed in document by Juan and Dr. Akbas to edit what needed to be fixed including small grammatical errors and references for clarification [Sections edited: Human Factors Requirements; Introduction; Data Requirements]
 
 Date: 11/12/2020
-Time: 
- * SDS editing:
+Time: 3:20-4:30
+ * SDS editing: Broadened explanation of System Overview, added in and began sections 1.3 and 1.4 that were not included previously, adjusted figures in sections 3 to correspond to appropriate explanations
+ * Researched some methods of analyzing communication to "get around" the restrictions that Apple has on accessing information, found only information that allows access to logs by getting permission legally from phone provider companies. Team decided to go with iTunes back-up files and converting to CSV files to read information from those
 
 Date: 11/12/2020
 Time: 
- * Stand Up briefing: Modified SRS to reflect editing need from comments, added in reference to guidance on age requirements, removed name from sections, took out unnecessary point from dat requirements
+ * Stand Up briefing: Modified SRS to reflect editing need from comments, added in reference to guidance on age requirements, removed name from sections, took out unnecessary point from data requirements
 
 Date: 11/13/2020
 Time: 
