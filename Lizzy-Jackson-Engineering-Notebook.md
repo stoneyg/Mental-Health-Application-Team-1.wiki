@@ -97,7 +97,7 @@ Time:
 
 Date: 11/12/2020
 Time: 
- * Stand Up briefing:
+ * Stand Up briefing: Modified SRS to reflect editing need from comments, added in reference to guidance on age requirements, removed name from sections, took out unnecessary point from dat requirements
 
 Date: 11/17/2020
 Time: 
