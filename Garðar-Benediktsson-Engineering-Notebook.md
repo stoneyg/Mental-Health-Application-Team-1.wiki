@@ -1,5 +1,5 @@
 **Outline for standup meeting on 11/12/20**
-* Worked on the Test Plan with the group
+* Finalized the Test Plan with the group
 * Watched videos on notifications
 * Implemented a permission request to send notifications in the project
 
