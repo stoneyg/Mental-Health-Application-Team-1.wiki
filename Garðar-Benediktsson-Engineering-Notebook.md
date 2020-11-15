@@ -1,3 +1,9 @@
+11/15/20
+* Looked for better ways to implement notifications than local notifications because they do not offer the features our project needs. I found out that we will probably need push notifications. Read more about them and it looks like we will need an Apple developer membership. Will continue to look into the matter to try to find a work-around.
+
+11/14/20
+* Implemented a timed notification into the project (local notification)
+
 **Outline for standup meeting on 11/12/20**
 * Finalized the Test Plan with the group
 * Watched videos on notifications
