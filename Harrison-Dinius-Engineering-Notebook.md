@@ -1,3 +1,11 @@
+11/17/20
+
+Daily Standup Briefing: We will be able to use a program on the user's computer to take an iTunes backup and create a .csv containing message history data.  The next step will be looking into making sure that csv is properly formatted, can be read, how to import it into the app, etc.  This will allow the rest of the app to stay as-is at least for the rest of this semester, without changing goals/priorities of the project.
+
+11/13/20
+
+As a group we have determined that for now we will have to use an external tool for taking the iTunes backup the user creates and creating a csv file that has the message history logs.  I spent two hours trying different tools out, as well as looking at potentially open-source options on Github we might be able to take and adapt for ourselves.
+
 11/12/20
 
 Daily Standup Briefing: Research shows that you cannot grab iOS messaging/call/FaceTime history from within the phone/application itself, Apple privacy reasons makes that impossible.  However there may be alternatives with external API's and cloud computing that may make this a possibility using iTunes backups, which can be accessed and read by third-party programs (as best I can tell so far).  The end result is that at least for this semester, the application will probably only be able to read from sample data that we feed it.
