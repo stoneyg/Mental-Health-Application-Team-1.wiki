@@ -111,7 +111,7 @@ Time: 12:00-1:45
 
 Date: 11/17/2020
 Time: 
- * Stand Up briefing:
+ * Stand Up briefing: researched what it would take to be able to allow push notifications, only found that Apple Developer is required...worked on SDS trying to input missing sections and adjust minor changes. Will need to begin working on the changes for giving explanation under design
 
 Date: 11/19/2020
 Time: 
