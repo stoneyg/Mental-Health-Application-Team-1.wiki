@@ -1,6 +1,6 @@
 11/17/20
 
-Daily Standup Briefing: We will be able to use a program on the user's computer to take an iTunes backup and create a .csv containing message history data.  The next step will be looking into making sure that csv is properly formatted, can be read, how to import it into the app, etc.  This will allow the rest of the app to stay as-is at least for the rest of this semester, without changing goals/priorities of the project.
+Daily Standup Briefing: We will be able to use a program on the user's computer to take an iTunes backup and create a .csv containing message history data.  The next step will be looking into making sure that csv is properly formatted, can be read, how to import it into the app, etc.  This will allow the rest of the app to stay as-is at least for the rest of this semester, without changing goals/priorities of the project.  I also updated the meeting notes for the most recent two Standup Meetings.
 
 11/13/20
 
