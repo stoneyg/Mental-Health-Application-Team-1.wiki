@@ -107,6 +107,7 @@ Time: 11:30-12:00
 Date: 11/17/2020
 Time: 12:00-1:45
  * SDS editing, added in Sections 5 & 6 and made a point to note that section 5 does not apply to our project, worked on section 6 to build base for future editing
+ * Researched how to allow push notifications from the application, only found some info that all required being an Apple Developer (will need to request money from the school), this also may mean linking the application to a data server 
 
 Date: 11/17/2020
 Time: 
