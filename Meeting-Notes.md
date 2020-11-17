@@ -1,3 +1,7 @@
+**11/12/20 Sprint 3 Standup Meeting**
+
+* The team provided updates on how everyone is doing progress-wise.  The group explained to Dr. Akbas that Apple does not allow app's to read the user's messaging/calling logs.  He said it will be acceptable for the user to upload their own data logs for the app to work with, and if that can be put into the format of a .csv then that would be ideal too.
+
 **11/10/2020 Sprint 3 Standup Meeting**
 
 **SDS Questions**
