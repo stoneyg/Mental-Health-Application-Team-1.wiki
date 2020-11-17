@@ -1,3 +1,11 @@
+**11/17/20 Sprint 3 Standup Meeting**
+
+* Gardar: Issue with push notifications, without an Apple's Developer license we can only have local (not global) notifications for now.  Dr. Akbas says that will be okay then for this semester and we can look into that for next semester.
+* Harrison: We will be able to export the data using iTunes backups into a .csv file for reading, which Dr. Akbas is okay with as the app is really just a research tool for this semester.
+* Jason: Continued work on the radar chart, and while it cannot be interacted with it can be used as a visual aid for the user.
+* Gabi: Not much to report on, getting caught up after quarantine.
+* Lizzy: Continued work on SDS and SRS, attending to comments left on them; also helped Gardar with Apple Developer license research.
+
 **11/12/20 Sprint 3 Standup Meeting**
 
 * The team provided updates on how everyone is doing progress-wise.  The group explained to Dr. Akbas that Apple does not allow app's to read the user's messaging/calling logs.  He said it will be acceptable for the user to upload their own data logs for the app to work with, and if that can be put into the format of a .csv then that would be ideal too.
