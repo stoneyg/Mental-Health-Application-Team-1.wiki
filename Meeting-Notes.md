@@ -1,3 +1,17 @@
+**11/19/20 Sprint 3 Standup Meeting**
+
+* Lizzy: Started work on making hand-drawn diagrams in SDS into digital ones; also further confirming we need the Apple Developer membership to fully utilize the developer environment
+* Jason: Going to tie together his work with the main app that Gardar has
+* Harrison: Still finding the best program to use for getting data from the iTunes backup
+* Gardar: Can send push notifications from the terminal; again, will need Apple Developer to fully utilize notifictions
+* Gabi: Clearing time up in schedule and should have something to demo next Tuesday
+
+Comments:
+- Changes with getting data need to be reflected in the documents (such as with the iTunes backup)
+- We should be getting test plan feedback this weekend
+- With regards to what can't be implemented without Apple Developer account, we would just say that this is what it would look like
+	- If we can't get the notifications working perfectly it's okay, show what we can in the demo
+
 **11/17/20 Sprint 3 Standup Meeting**
 
 * Gardar: Issue with push notifications, without an Apple's Developer license we can only have local (not global) notifications for now.  Dr. Akbas says that will be okay then for this semester and we can look into that for next semester.
