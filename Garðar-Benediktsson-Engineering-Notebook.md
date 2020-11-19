@@ -1,3 +1,16 @@
+**Outline for standup meeting on 11/17/20**
+* Researched push notifications even more
+* Was able to send a push notification to the simulator
+
+11/18/20
+* Watched 2 tutorials on push notifications (45min) and read about how to implement it
+* Found out you can use it with Firebase (have to look better into that)
+* Was able to send a remote notifications to the simulator
+
+**Outline for standup meeting on 11/17/20**
+* Implemented notifications into the project
+* Read about different types of notifications. Local notifications do not suit our project. Looked into remote notifications. Looks like that is what we need.
+
 11/15/20
 * Looked for better ways to implement notifications than local notifications because they do not offer the features our project needs. I found out that we will probably need push notifications. Read more about them and it looks like we will need an Apple developer membership. Will continue to look into the matter to try to find a work-around.
 
