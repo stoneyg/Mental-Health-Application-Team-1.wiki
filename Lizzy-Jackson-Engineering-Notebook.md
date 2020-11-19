@@ -113,9 +113,14 @@ Date: 11/17/2020
 Time: 
  * Stand Up briefing: researched what it would take to be able to allow push notifications, only found that Apple Developer is required...worked on SDS trying to input missing sections and adjust minor changes. Will need to begin working on the changes for giving explanation under design
 
+Date: 11/18/2020
+Time: 11:00-12:15
+ * Researched more to see what can be done about the push notifications but could not find much more other than what we already know, that we need a Apple Developer license
+ * Was working on designs for the DFD and Statechart online, unfortunately internet gave out and lost my progress >:(
+
 Date: 11/19/2020
 Time: 
- * Stand Up briefing:
+ * Stand Up briefing: Not much progress due to internet issues, still working on creating official designs for DFD and Statechart. Slow progress on rest of SDS/SDD but is almost ready (not much left to do on it)
 
 Date: 11/24/2020
 Time: 
