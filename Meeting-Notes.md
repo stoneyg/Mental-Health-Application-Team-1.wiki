@@ -1,3 +1,21 @@
+**11/24/20 Sprint 3 Standup Meeting (Last Meeting!)**
+
+Test Plan Questions:
+
+- Usability Testing: Try to be as clear as possible?
+	* The things we are testing should be matching requirements that already in the SRS, and that the tests being done are meeting the customer's needs.  We can probably relate these to a requirement where the user has to input or interact with the app; in order for the user to be able to read or input data they need to be able to read and navigate the UI, so we should have these usable tests related to those requirements.  We need to ensure that these are related to requirements that the user needs.
+	* Also, include quantities whenever possible (for "clear", "large enough", etc.).
+	* Dr. Akbas suggests collecting all the test cases in one section and then at the end of an appendix, include all of the test cases as one big table rather than giving them here (this is up to us).  We could also add these into the Execution Plan section as well.
+	* Again, Dr. Akbas would prefer section 3.3 not have any test cases there but rather have them all grouped together in one place.
+	
+"Last Meeting Retrospective":
+
+- It would be good for us to discuss on what we did well, what we didn't, how to learn and improve upon regardless of whether we stay on this project or go to a different one next semester.
+	* Our group had excellent communication and made sure that nobody was left with any big issue to work on alone, but rather the whole group with work together to fix issues and keep everyone on the same page.
+	* Our group had some issues with procrastination and waiting to long to do work/research, so if in the future we make sure to do research on the plans we make sooner rather than later, then any issues we run into will not be as damaging to the project.  There will be time to properly address these issues and find workarounds if need be with less stress for the group.
+	* We should have had an active, clear Scrum Master in the group.  Next semester we should establish that from the get go.
+
+
 **11/19/20 Sprint 3 Standup Meeting**
 
 * Lizzy: Started work on making hand-drawn diagrams in SDS into digital ones; also further confirming we need the Apple Developer membership to fully utilize the developer environment
