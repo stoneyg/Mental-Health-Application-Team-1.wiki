@@ -122,6 +122,10 @@ Date: 11/19/2020
 Time: 
  * Stand Up briefing: Not much progress due to internet issues, still working on creating official designs for DFD and Statechart. Slow progress on rest of SDS/SDD but is almost ready (not much left to do on it)
 
+Date: 11/18/2020
+Time: 11:30-12:50
+ * Finished computerized DFD design for both Level 1 and Level 0
+
 Date: 11/24/2020
 Time: 
  * Stand Up briefing:
