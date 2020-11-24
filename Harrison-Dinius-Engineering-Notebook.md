@@ -1,3 +1,7 @@
+11/24/20
+
+Daily Standup Briefing: I spent two hours this morning continuing to narrow down the choice of potential programs to use for data extraction from the iTunes backups, and I am looking at several different potential options now.
+
 11/19/20
 
 Daily Standup Briefing: Not much accomplished as I spent virtually all day Wednesday taking exams.  This morning I spent about an hour spending some more time looking at programs (specifically started looking at open source projects on Github) to see about extracting this data.  Spent a lot of that time getting Python set up on my Mac.
