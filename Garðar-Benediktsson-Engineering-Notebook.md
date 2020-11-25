@@ -1,3 +1,9 @@
+**Outline for standup meeting on 11/24/20**
+* Did research on Google's Firebase and created a project
+
+11/23/20
+* Created a Firebase project and played around with it 
+
 11/22/20
 * Watched two videos on how to use Google's Firebase cloud messaging to send push notifications to an iOS device (45min)
 
