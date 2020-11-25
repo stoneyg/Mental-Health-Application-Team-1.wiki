@@ -1,5 +1,6 @@
 **Outline for standup meeting on 11/24/20**
-* Did research on Google's Firebase and created a project
+* Did research on Google's Firebase
+* Created a Firebase project 
 
 11/23/20
 * Created a Firebase project and played around with it 
