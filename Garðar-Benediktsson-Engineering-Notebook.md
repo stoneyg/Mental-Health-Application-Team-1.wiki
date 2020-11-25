@@ -1,4 +1,7 @@
-**Outline for standup meeting on 11/17/20**
+11/22/20
+* Watched two videos on how to use Google's Firebase cloud messaging to send push notifications to an iOS device (45min)
+
+**Outline for standup meeting on 11/19/20**
 * Researched push notifications even more
 * Was able to send a push notification to the simulator
 
