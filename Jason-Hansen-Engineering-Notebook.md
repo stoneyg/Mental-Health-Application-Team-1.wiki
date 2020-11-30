@@ -8,10 +8,10 @@
 * Created new branch with integrated view and framework
 * Needed to ensure framework was included
 * Ask for visual recommendations for:
-     >Colors of lines or triangle
-     >Animation Duration  
-     >Animation Triggers
-     >Line size for readability 
+     >Colors of lines or triangle  
+     >Animation Duration     
+     >Animation Triggers  
+     >Line size for readability    
 
 **11/19/2020 - Standup Meeting**
 * Move work on Radar Chart to actual project
