@@ -1,3 +1,17 @@
+11/30/20
+* We all worked on all the documents
+* Put the finishing touch on the editing on the documents
+
+11/29/20
+* Worked on my sections on the Test Plan
+
+11/28/20
+* Did research on how to pass values between views (25min)
+* Watched two tutorials on passing values between views (30min)
+
+11/25/20
+* Did research on how to save a value and keep it saved even after the app is closed, so when the user opens it again, it stays (40min).
+
 **Outline for standup meeting on 11/24/20**
 * Did research on Google's Firebase
 * Created a Firebase project 
