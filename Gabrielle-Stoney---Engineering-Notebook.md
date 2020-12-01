@@ -1,5 +1,54 @@
 Gabrielle Stoney's Engineering Notebook. 
 
+**Documentation Catchup 11/30/2020**
+
+* Worked on finalizing all the documents and Zenhub. 
+
+**Outline for Standup Demo 11/24/2020**
+
+* Questions about test plan.
+* Still working on algorithm.
+
+**Worked on Algorithm 11/22/2020** 
+
+Working on oranizing contacts and merging Gardar's work with mine. 
+
+**Outline for Standup Demo 11/19/2020**
+
+* Not much progress on application. 
+
+**Outline for Standup Demo 11/17/2020**
+
+* Not much progress on application. 
+* Questions about the SDD.
+
+**Outline for Standup Demo 11/12/2020** 
+
+* Worked on organizing contact data based off algorithm. 
+
+**Worked on Algorithm 11/11/2020**
+
+* Wrapped up making algorithm data save to CSV.
+* Worked on ordering contacts based off algorithm data.
+
+**Outline for Standup Demo 11/10/2020**
+
+* Worked on test plan.
+
+**Test Plan Development 11/09/2020**
+
+* Worked on adding my section to the test plan.
+
+**Outline for Standup Demo 11/05/2020**
+
+* Working on test plan. 
+* Working on making the algorithm save its data to an new CSV file. 
+
+**Worked on Algorithm 11/04/2020**
+
+* Worked on making the algorithm save its data to a new CSV file.
+* Worked on test plan and had a meeting about what to do with the test plan. 
+
 **Outline for Standup Demo 11/03/2020**
 
 * Held a sprint retrospective meeting. 
