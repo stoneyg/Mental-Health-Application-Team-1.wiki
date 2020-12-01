@@ -1,6 +1,10 @@
+11/30/30
+
+Like most everyone else in the group, I took some time off over Thanksgiving break and jumped back in to things with the start of the week.  Today I started with a little work on the project and starting back up on my code for reading from a csv, but 99% of my time spent working on the project today was finishing up the documentation due (SRS, SDS, and Test Plan).  I spent half an hour going over comments left on the documents, then our group had a two-and-a-half hour-long meeting making changes, adjustments, adding in missed sections, and so on.  We also went through our engineering notebooks to help flesh out the revision histories properly, and cleaned up the Scrum Board.  I prioritized work on the Test Plan and SDS, helping further define test cases and transcribing the written diagrams to digital format, respectively.  I spent another hour or so after our meeting continuing to clean up the documents, make some more amendments to the documents and helping my teammates get them ready for submission.
+
 11/24/20
 
-Daily Standup Briefing: I spent two hours this morning continuing to narrow down the choice of potential programs to use for data extraction from the iTunes backups, and I am looking at several different potential options now.
+Daily Standup Briefing: I spent two hours this morning continuing to narrow down the choice of potential programs to use for data extraction from the iTunes backups, and I am looking at several different potential options now.  I also updated the meeting notes.
 
 11/19/20
 
