@@ -130,7 +130,10 @@ Date: 11/23/2020
 Time: 10:00-11:00
  * Finished computerized statechart design, put both into SDS for final presentation (replaced old designs)
 
-Date: 11/24/2020
-Time: 
+Date: 11/24/2020 
  * Stand Up briefing: Finished computerized designs of DFD and statechart to replace handwritten ones for SDS. Worked on editing some of the sections in SDS with feedback attached, viewed feedback for Test Plan V1
+
+Date:11/29/2020
+Time: 10:30-11:00
+ * Fixed minor errors on the designs and worked with Team to get designs into final version of the SDD. Reviewed SRS to ensure it was ready for final draft submittal
 
