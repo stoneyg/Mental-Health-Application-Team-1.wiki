@@ -1,3 +1,16 @@
+12/06/20
+* Did some reading on the SIGABRT error
+
+12/04/20
+* Kept on reading on UserDefaults (30min)
+* Tried to implement it but kept on hitting a SIGABRT error.
+* Plan on looking better into this SIGABRT error
+
+12/02/20
+* Did research on how to save a value in the app (45mins)
+* Found something called UserDefaults
+* Tried implementing it in the project - not successful (45min)
+
 11/30/20
 * We all worked on all the documents
 * Put the finishing touch on the editing on the documents
