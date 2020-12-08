@@ -133,7 +133,14 @@ Time: 10:00-11:00
 Date: 11/24/2020 
  * Stand Up briefing: Finished computerized designs of DFD and statechart to replace handwritten ones for SDS. Worked on editing some of the sections in SDS with feedback attached, viewed feedback for Test Plan V1
 
-Date:11/29/2020
+Date:12/7/2020
 Time: 10:30-11:00
- * Fixed minor errors on the designs and worked with Team to get designs into final version of the SDD. Reviewed SRS to ensure it was ready for final draft submittal
+ * Created individual slide for Final Presentation, created bullets of contributed work thus far
 
+Date:12/8/2020
+Time: 5:00-6:45
+ * Team meeting, put together slide for powerpoint on work committed during semester, helped put together sprint retrospective
+
+Date:12/8/2020
+Time: 5:00-6:45
+ * Team meeting, put together slide for powerpoint on work committed during semester, helped put together sprint retrospective
