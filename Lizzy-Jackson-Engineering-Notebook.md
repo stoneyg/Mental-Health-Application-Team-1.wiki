@@ -140,7 +140,3 @@ Time: 10:30-11:00
 Date:12/8/2020
 Time: 5:00-6:45
  * Team meeting, put together slide for powerpoint on work committed during semester, helped put together sprint retrospective
-
-Date:12/8/2020
-Time: 5:00-6:45
- * Team meeting, put together slide for powerpoint on work committed during semester, helped put together sprint retrospective
