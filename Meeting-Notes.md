@@ -6,11 +6,8 @@
 * Improve the algorithm. 
 * Question is we want to keep the database/cloud computing for this semester's project. 
 * Would like to listen to Akbas ideas for this project.
-
 * We talked about assigning a scrum master last semester and we decided that it would be Gardar. 
-
-- Questions for Akbas:
-       * What feedback could you give us for the test plan? 
+* What feedback could you give us for the test plan? 
 
 **11/30/20 Sprint 3 Documentation Meeting**
 
