@@ -1,5 +1,13 @@
 Gabrielle Stoney's Engineering Notebook. 
 
+**Recorded Meeting Minutes 01/26/2021** 
+
+* Spoke with Dr. Akbas in standup meeting discussing his ideas moving forward with this project. Recorded this meeting in the team meeting minutes. 
+
+**Recorded Meeting Minutes 01/24/2021**
+
+* Recorded meeting minutes for a meeting to discuss our product backlog and what we would like to do moving forward with this semester. 
+
 **Documentation Catchup 11/30/2020**
 
 * Worked on finalizing all the documents and Zenhub. 
