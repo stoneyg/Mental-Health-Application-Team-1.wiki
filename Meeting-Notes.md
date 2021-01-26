@@ -1,3 +1,10 @@
+**01/26/2021 Sprint 1 Meeting**
+
+* Discussed our product backlog and wanted keep with some of the ideas from our spring retrospective. 
+* Akbas idea: Collecting data from certain periods, and then comparing those periods of time against each other. We can use machine learning to look for these discrepancies, ask the machine learning algorithm the questions that we would like to ask the user instead that might adjust the algorithm. 
+* Make the application stronger by collecting data from different applications. Once we have this data, we just need to identify how we would like to analyze this data and for what purpose. 
+* Will reach out to Dr. Akbas about meeting separately to discuss more in detail what we would like to do with the research standpoint of this project. 
+
 **01/24/2021 Spring Semester Project Goals**
 
 * Want to add machine learning. 
