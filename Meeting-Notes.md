@@ -1,3 +1,9 @@
+**01/27/2021 Meeting on Product Backlog**
+
+* We discussed how we would like to use the machine learning: changing the weights, filtering out the data, looking to using other social media applications to pull data from. 
+* Created a time to 
+* We want to discuss with Akbas in our Standup Meeting about our test plan document. Furthermore, how we would utilize machine learning and if he knows anything about social media API's. 
+
 **01/26/2021 Sprint 1 Meeting**
 
 * Discussed our product backlog and wanted keep with some of the ideas from our spring retrospective. 
@@ -15,8 +21,6 @@
 * Would like to listen to Akbas ideas for this project.
 * We talked about assigning a scrum master last semester and we decided that it would be Gardar. 
 * What feedback could you give us for the test plan? 
-
-***
 
 **11/30/20 Sprint 3 Documentation Meeting**
 
