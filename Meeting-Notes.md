@@ -1,3 +1,12 @@
+**01/28/2021 Stand Up Meeting**
+
+* Create a case studio that will discuss the "product". 
+* Suggested idea: research and algorithm, apply that algorithm, then we should expect a result based off this algorithm. 
+* We discussed that we would like to decide if we need machine learning or not and if we can narrow down what we want for a result. 
+* Suggested idea: Develop a better algorithm that is closer to what is proposed in the paper, add more apps. This may be enough for a product. 
+* Big emphasis on getting more data from different applications. **What data can we get?** 
+* Improve our algorithm is the main goal and can focus more on that part of the product. 
+
 **01/27/2021 Meeting on Product Backlog**
 
 * We discussed how we would like to use the machine learning: changing the weights, filtering out the data, looking to using other social media applications to pull data from. 
