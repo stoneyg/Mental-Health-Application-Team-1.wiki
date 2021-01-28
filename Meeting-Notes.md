@@ -16,6 +16,8 @@
 * We talked about assigning a scrum master last semester and we decided that it would be Gardar. 
 * What feedback could you give us for the test plan? 
 
+***
+
 **11/30/20 Sprint 3 Documentation Meeting**
 
 The team met for two-and-a-half hours to go over the documentation and work together on making adjustments, adding missing content, addressing comments, and cleaning up the documents once all of that was done.  We worked hard to get them ready for submission.  We also addressed what needs to be finished on the project by the end of this week (the deadline we've set for ourselves is Saturday) so we have several days to assemble and practice the presentation so that we are well prepared for the Demo Presentation on the 9th.
