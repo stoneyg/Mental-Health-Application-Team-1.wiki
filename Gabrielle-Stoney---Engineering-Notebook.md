@@ -1,5 +1,11 @@
 Gabrielle Stoney's Engineering Notebook. 
 
+**Recorded Meeting Minutes 01/27/2021**
+
+* Met to discuss what we would like to plan for what we would like accomplish this semester. 
+* Decided to set up a meeting with a Dr. Akbas for Friday at 9am to talk about moving forward with the project. 
+
+
 **Recorded Meeting Minutes 01/26/2021** 
 
 * Spoke with Dr. Akbas in standup meeting discussing his ideas moving forward with this project. Recorded this meeting in the team meeting minutes. 
