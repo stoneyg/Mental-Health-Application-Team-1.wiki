@@ -1,4 +1,11 @@
 
+02/01/21
+* Did some research on social media APIs.
+* Found out how to download my own data from Facebook, Instagram and Snapchat. Set an request to get that data. I will receive it in the next couple of days via a JSON file.
+
+
+
+
 ### Semester 1 below 
 
 12/06/20
