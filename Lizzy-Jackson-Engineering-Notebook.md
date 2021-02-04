@@ -144,3 +144,7 @@ Time: 5:00-6:45
 Date: 1/24/2021
 Time: 4:00-:445
  * Team meeting for ideas and decision on what to do going forward with project, agreed to present product backlog ASAP
+
+Date: 2/4/2021
+Time: 12:00-12:15
+ * Input tasks to do in Github for documentation, reviewed comments on Test plan
