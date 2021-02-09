@@ -1,6 +1,6 @@
 2/9/21
 
-Added the meeting notes I had for the standups on 2/2 and 2/4, also continued research on the cloud service and Facebook/Messenger API integration.
+Added the meeting notes I had for the standups on 2/2 and 2/4, also continued research on the cloud service and Facebook/Messenger API integration.  As far as Facebook goes, it has an SDK with a feature/component called the Graph API that allows you to pull all sorts of data from the account of the currently signed-in user, which includes what posts they like.  I am less certain about Messenger; you can send messages through an API with it but I cannot find anything so far on pulling data about who is being messaged and when.
 
 2/6/21
 
