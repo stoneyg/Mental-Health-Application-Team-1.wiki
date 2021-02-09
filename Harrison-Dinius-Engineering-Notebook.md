@@ -1,3 +1,20 @@
+2/9/21
+
+Added the meeting notes I had for the standups on 2/2 and 2/4, also continued research on the cloud service and Facebook/Messenger API integration.
+
+2/6/21
+
+Spent a couple hours researching the potential for using a cloud service to pull local user data (call/text) and seeing if that would be feasible at all this semester, or if we should completely devote our energy to the API integration instead.
+
+2/4/21
+
+Spent about half-an-hour adding the tasks I will be working on this semester to the PBL/Zenhub, as well as cleaning up the old tasks still left in the PBL from last semester.
+
+1/24/21
+
+Met with team for a little under an hour to start getting a general idea of our goals/intentions for the project this semester.  We each pitched in our ideas and thoughts on the project and what we could approach Dr. Akbas with in the coming week regarding tasks/PBL setup.
+
+***
 12/6/20
 
 After three hours today I finally found a tool to export the call history log from an iTunes backup to a csv file, and I shared it with Gabi, who is going to use her knowledge of reading from csv files to pull the necessary data.  In the meantime I am still looking for a tool to get message history but my efforts have been fruitless so far.  It turns out a lot of these tools online, especially on GitHub, no longer work after changes Apple made to how the data is stored in iTunes backups a couple years ago, and many have not been updated since.  Once again, Apple's stringent privacy policy changes have changed how the project will have to be approached in the future.  I am already planning to spend some time over the break researching for a better solution to this to implement next semester, as this whole ordeal has been very frustrating.
