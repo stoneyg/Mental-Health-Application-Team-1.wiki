@@ -4,7 +4,7 @@ Added the meeting notes I had for the standups on 2/2 and 2/4, also continued re
 
 2/6/21
 
-Spent a couple hours researching the potential for using a cloud service to pull local user data (call/text) and seeing if that would be feasible at all this semester, or if we should completely devote our energy to the API integration instead.
+Spent a couple hours researching the potential for using a cloud service to pull local user data (call/text) and seeing if that would be feasible at all this semester, or if we should completely devote our energy to the API integration instead.  So far what I'm finding mostly just confirms what I found last semester.  It may be possible but at this point it might be more worthwhile to invest in the API's integration, which we know will work.
 
 2/4/21
 
