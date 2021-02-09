@@ -1,3 +1,23 @@
+**02/4/2021 Standup Meeting**
+
+* Our PBL does not have an exact system for working out estimates.
+  * Dr. Akbas suggests taking tasks that would take a sprint, breaking them down so each is a week at most; estimate can equate to number of days for task completion
+* We should put together a goal/scenario for Sprint 1 (and the other Sprints too, but Sprint 1 is most important right now); start with overall semester goal and divide into sprints
+* He expects the Sprint 1 goal by Tuesday
+* Don't stay in the exploring phase too long, we should find out ASAP what is possible and start moving forward
+* He also wants a breakdown of what changes will be made to the algorithm; "we are going to give you this algorithm, and show it is working" via tests
+
+**02/2/2021 Standup Meeting**
+
+* Dr. Akbas recommends assigning both difficulties and tasks (scope of the tasks and how many weeks it will take one/multiple people to complete) for every task
+  * This can also be used to make sure the task workload is evenly divided up between the team
+* Goals Dr. Akbas would like to see us fulfill:
+  * Try to break the tasks down to a more weekly basis, rather than having big tasks that will take multiple springs to complete
+  * Greater focus on the Scrum aspect of tasks this semester
+  * Burn down chart would be good to have for discussion but it's implementation is optional
+  * He also wants us to put emphasis on getting the data automatically/passively, rather than requiring the user to upload their own data sets
+* The team is planning to cut back/out our plans for machine learning and focus on social media platform integration instead for the data collection
+
 **01/28/2021 Stand Up Meeting**
 
 * Create a case studio that will discuss the "product". 
@@ -30,7 +50,7 @@
 * Would like to listen to Akbas ideas for this project.
 * We talked about assigning a scrum master last semester and we decided that it would be Gardar. 
 * What feedback could you give us for the test plan? 
-
+***
 **11/30/20 Sprint 3 Documentation Meeting**
 
 The team met for two-and-a-half hours to go over the documentation and work together on making adjustments, adding missing content, addressing comments, and cleaning up the documents once all of that was done.  We worked hard to get them ready for submission.  We also addressed what needs to be finished on the project by the end of this week (the deadline we've set for ourselves is Saturday) so we have several days to assemble and practice the presentation so that we are well prepared for the Demo Presentation on the 9th.
