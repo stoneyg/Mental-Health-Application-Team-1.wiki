@@ -148,3 +148,17 @@ Time: 4:00-:445
 Date: 2/4/2021
 Time: 12:00-12:15
  * Input tasks to do in Github for documentation, reviewed comments on Test plan
+
+Date: 2/7/2021
+Time: 5:00-6:45
+ * Reviewed SRS notes from last semester, made multiple comments on sections, adjusted some areas to begin reflecting new goal
+
+Date: 2/9/2021
+Time: 12:00-1:00
+ * Made changes according to all notes about incorrect information that aligned with last semesters goal
+ * Added new notes about multiple requirements that either needed to be updated, changed, or completely deleted
+
+Date: 2/11/2021
+Time: 12:45-2:00
+ * Combed through the SRS one last time to detect and make note of any large issues that would not be sufficient for V! submittal
+ * Uploaded/submitted SRS Version 1 to Github for turn-in
