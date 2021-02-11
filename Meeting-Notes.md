@@ -1,3 +1,15 @@
+**02/9/2021 Standup Meeting**
+
+* On the topic of further research:
+  * For the first half of the sprint or so we can do data exploration (determine exactly what resources are usable for the app)
+  * By the end of the sprint we should be absolutely certain what can be used, and include that in our presentation
+    * Specifically present on what is available, what is not, and what we analyzed
+  * Goal should be choosing a minimum of one API to pull data from
+* We can use what we already have for the SRS but remember that the SRS we submit needs to reflect what we are working on now, not the project from last semester
+  * Get rid of requirements that are no longer valid
+  * Okay to make requirements that extend pre-existing facets of the app
+  * Should stand on it's own, shouldn't need another SRS to understand this SRS
+
 **02/4/2021 Standup Meeting**
 
 * Our PBL does not have an exact system for working out estimates.
