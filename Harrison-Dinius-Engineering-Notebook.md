@@ -1,3 +1,11 @@
+2/11/21
+
+Spent an hour making changes to/amending requirements in the SRS, helping get it updated for this semester.  Also added the meeting notes from Tuesday's meeting.
+
+2/10/21
+
+Spent an hour beginning to install Facebook API on swift and see if it will work for pulling data.  I will have to wait until Friday/this weekend when I have proper time to sit down and go through all the data I can pull with the Graph API.
+
 2/9/21
 
 Added the meeting notes I had for the standups on 2/2 and 2/4, also continued research on the cloud service and Facebook/Messenger API integration.  As far as Facebook goes, it has an SDK with a feature/component called the Graph API that allows you to pull all sorts of data from the account of the currently signed-in user, which includes what posts they like.  I am less certain about Messenger; you can send messages through an API with it but I cannot find anything so far on pulling data about who is being messaged and when.  Ultimately it may be possible to integrate Messenger but I am not certain.
