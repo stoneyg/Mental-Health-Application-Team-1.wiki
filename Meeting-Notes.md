@@ -1,3 +1,21 @@
+**02/16/2021 Standup Meeting**
+
+* Dr. Akbas is fine with us reading from .json files because it does not look feasible to automatically/passively pull data while in the app
+  * At the end of the day he just wants to see lots of data from the individual, regardless of how it was obtained
+  * The algorithm, data implementation, and integration of these components together, are the most important aspects of these apps
+* Harrison: Facebook API cannot be used without Apple ID (obtained with Apple Developer program and registering the app); will have to go the .json route
+* Lizzy: Begun work on the SDS and marking on everything that needs to be changed/amended
+* Jason: Started downloaded .json files and inspecting the folder structure; downloaded Twitter API mockup project
+* Gardar: Begun trying to get the burndown chart together; will begin work on adjusting UI; still trying to get XCode project working with Gabi
+* Gabi: Needs to meet with Dr. Akbas to go over algorithm moving forward; computer still out-of-sorts
+
+**02/11/2021 Standup Meeting**
+
+* At the end of the sprint, we intend to present the research results on what data we will implement and how, as well as cosmetic changes that can be made (i.e. UI changes)
+* Again, Dr. Akbas emphasizes there cannot be any more API research after this sprint
+* The algorithm will have changes made to it so it better reflects the research paper (with a greater focus on the time element)
+* Test plan has a larger weight this semester so we should start it sooner rather than later
+
 **02/9/2021 Standup Meeting**
 
 * On the topic of further research:
