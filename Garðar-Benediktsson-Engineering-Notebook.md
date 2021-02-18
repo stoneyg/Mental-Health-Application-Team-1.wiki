@@ -1,3 +1,29 @@
+02/17/21
+* Started creating new UI designs for our views
+
+02/15/21
+* Met up with Gaby and she went over her code with me. Just need some tweaking to get it up and running. Mostly problems with getting the files in the right path.
+* Found a way to implement the pop-ups in Xcode.
+
+02/14/21
+* Made progress on the Xcode project. Planned a meet-up with Gaby to go over the code together
+* Looked into how to create pop-ups for when we want to send surveys to the user as well as for the contact verification pop-up
+
+02/12/21
+* Can't seem to correct the errors I get on the Xcode project. Started to build the project up again from scratch
+
+02/10/21
+* Helped with putting the final touch on the SRS
+
+02/09/21
+* Kept on working on getting Gaby's part into my Xcode project. Made some progress: do not get the same error as before. Now I get a new one
+
+02/07/21
+* Looked into Burndown charts and how we could effectively implement that into our Scrum project.
+
+02/04/21
+* Took a look at the data that I got from the social media. Assessed how we could use that data
+* Tried to import Gaby's part of the project into my Xcode project
 
 02/01/21
 * Did some research on social media APIs.
