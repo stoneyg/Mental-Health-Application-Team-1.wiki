@@ -1,3 +1,15 @@
+2/18/21
+
+Added the meeting notes from the 11th and 16th to the wiki for reference (didn't realize I forgot to add the meeting notes from the 11th until I went to add the meeting notes from Tuesday).  Talking with team about SDD and looking over the comments and edits on there to make sure everything is as sorted out as we can get it for it's submission today.  Will download my Facebook data as a .json; also going to start looking into how to parse that in Swift.  I'll have a definitive solution worked out (even if it isn't 100% working) regarding parsing the file so I can show off my findings in the Sprint 1 demo next week.
+
+2/16/21
+
+Spent an hour and a half looking for a workaround for the Facebook problem but there isn't one.  We will have to look into reading and pulling data from .json files instead.
+
+2/13/21
+
+Spent two hours investigating Facebook API.  Found out after downloading the SDK and setting a project up in XCode that you have to have an App ID to connect to Facebook Analytics (with the Graph API), which requires registering the app via the Apple Developers program.  Going to see if there's any workaround for this.
+
 2/11/21
 
 Spent an hour making changes to/amending requirements in the SRS, helping get it updated for this semester.  Also added the meeting notes from Tuesday's meeting.
