@@ -162,3 +162,12 @@ Date: 2/11/2021
 Time: 12:45-2:00
  * Combed through the SRS one last time to detect and make note of any large issues that would not be sufficient for V! submittal
  * Uploaded/submitted SRS Version 1 to Github for turn-in
+
+Date: 2/16/2021
+Time: 8:00-9:30
+ * Combed through the SDS for edits that needed to be made for the V1 submittal on Thursday, removed a couple unnecessary sections
+
+Date: 2/18/2021
+Time: 11:45-12:45
+ * Finalized edits in the SDS for V1 submittal today
+ * Worked with team to decide on what to include and make notes for what should be added in later on after research and design pieces are finalized
