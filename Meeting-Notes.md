@@ -1,3 +1,22 @@
+**02/16/2021 Sprint 1 Organization Demo**
+
+**Deciding What Data To Use**
+
+* Call and Facetime are the only forms of data we can get off of a users phone. 
+* Can pull contacts from a users phone and will be used at the master list for figuring out a users friends on social media. 
+* Jason is planning to finalize the authentication process for Twitter - API will then be implemented in the application. 
+* Have Facebook, Instagram, Snapchat data that we plan to use. Looking into a .json parser into swift. 
+
+**Design for Application Moving Forward**
+
+* Circle page
+* Weights page
+* Block number page. 
+
+**Algorithm** 
+
+* Working with Akbas to figure out how to put a weight on an interaction. Also combing through the shared article to understand key words that will help design this application. 
+
 **02/16/2021 Standup Meeting**
 
 * Dr. Akbas is fine with us reading from .json files because it does not look feasible to automatically/passively pull data while in the app
