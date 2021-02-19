@@ -1,3 +1,7 @@
+02/18/21
+* Updated Xcode to the latest version. Hoped that that would help me fix the problem, but it made it worse. Now my original project got errors as well as the whole storyboard for that project got erased. This is starting to look like a joke Apple is pulling on me. Worked on retrieving my original project.
+
+
 02/17/21
 * Started creating new UI designs for our views
 
