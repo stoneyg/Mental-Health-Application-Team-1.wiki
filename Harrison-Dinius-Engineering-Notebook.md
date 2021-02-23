@@ -1,3 +1,11 @@
+2/22/21
+
+I spent a couple hours throughout the course of the day investigating and playing around with parsing JSON files in Swift.  Swift has JSON file parsing functionality built into it, so there doesn't seem to be much reason to convert it to a CSV first.  Depending on how integration goes, it is possible that relevant data pulled from the JSON will still be written to a CSV for the sake of the algorithm, so that the work from last semester hopefully doesn't have to be redone, but again I will have to work with Gabi on that.  Either way, this should make the process fairly simple on the user's end.
+
+2/19/21
+
+Meet in-person with the team to go over finalizing project decisions, this way we can present on our research and how exactly we will be proceeding for the Sprint 1 Demo.  I am going to discuss how the master contact list (pulled from the user's phone) will be used to connect all of the user's contacts from the different social media platforms they use.
+
 2/18/21
 
 Added the meeting notes from the 11th and 16th to the wiki for reference (didn't realize I forgot to add the meeting notes from the 11th until I went to add the meeting notes from Tuesday).  Talking with team about SDD and looking over the comments and edits on there to make sure everything is as sorted out as we can get it for it's submission today.  Will download my Facebook data as a .json; also going to start looking into how to parse that in Swift.  I'll have a definitive solution worked out (even if it isn't 100% working) regarding parsing the file so I can show off my findings in the Sprint 1 demo next week.
