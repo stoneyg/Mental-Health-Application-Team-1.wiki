@@ -1,3 +1,7 @@
+2/23/21
+
+Added Meeting Notes from the Standup last Thursday.  Started work on my portion of the presentation (just getting my notes together).
+
 2/22/21
 
 I spent a couple hours throughout the course of the day investigating and playing around with parsing JSON files in Swift.  Swift has JSON file parsing functionality built into it, so there doesn't seem to be much reason to convert it to a CSV first.  Depending on how integration goes, it is possible that relevant data pulled from the JSON will still be written to a CSV for the sake of the algorithm, so that the work from last semester hopefully doesn't have to be redone, but again I will have to work with Gabi on that.  Either way, this should make the process fairly simple on the user's end.
