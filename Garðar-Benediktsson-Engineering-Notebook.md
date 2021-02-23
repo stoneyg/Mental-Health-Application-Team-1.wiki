@@ -1,3 +1,10 @@
+02/22/21
+* Finished the ShowCircle View
+* Was able to implement everything into my Xcode project besides the Main.Storyboard from Gaby's Xcode project
+
+02/19/21
+* Worked on implementing the design for ShowCircle View
+
 02/18/21
 * Updated Xcode to the latest version. Hoped that that would help me fix the problem, but it made it worse. Now my original project got errors as well as the whole storyboard for that project got erased. This is starting to look like a joke Apple is pulling on me. Worked on retrieving my original project.
 
