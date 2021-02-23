@@ -1,4 +1,4 @@
-**02/16/2021 Sprint 1 Organization Demo**
+**02/19/2021 Sprint 1 Organization Demo**
 
 **Deciding What Data To Use**
 
@@ -16,6 +16,15 @@
 **Algorithm** 
 
 * Working with Akbas to figure out how to put a weight on an interaction. Also combing through the shared article to understand key words that will help design this application. 
+
+**02/18/2021 Standup Meeting**
+
+* Once again, Dr. Akbas reminded us that all decisions should be finished by the end of the sprint (regarding major design choices)
+* Lizzy: SDS has had major changes/updates made to it, so it should be a good base going forward for the rest of the semester
+* Gabi: established a meeting with Dr. Akbas for tomorrow to go over the algorithm more
+* Gardar: Trying to get a better look of the app for the demo, keep working on the pop-ups, still having trouble with the XCode project
+* Jason: tried playing with the Twitter API; should have what we need for passive data collection
+* Harrison: Started looking into how to parse .json files in Swift
 
 **02/16/2021 Standup Meeting**
 
