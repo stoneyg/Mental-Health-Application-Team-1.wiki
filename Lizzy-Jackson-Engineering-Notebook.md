@@ -179,3 +179,9 @@ Time: 3:00-3:45
 Date: 2/23/2021
 Time: 2:20-3:00
  * Team meeting, figured out exactly what needs to go onto the sprint demo, discussed who will discuss certain parts on the presentation, created presentation in Teams
+
+Date: 2/24/2021
+Time: 4:00-5:30
+ * Finished slides for Sprint demo
+ * Created sprints in ZenHub to make tracking what tasks are done or need to be done in certain time frames. Should allow for the time to view our product backlog based purely on the sprint we are in currently or have just finished
+ * Created documentation issues to be completed in Sprint 1, 2, & 3
