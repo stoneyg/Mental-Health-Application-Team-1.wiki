@@ -1,3 +1,18 @@
+**02/23/2021**
+
+* Verification on the Sprint 1 Demo:
+  * Talk in terms of the product; so not a slide per person
+  * A small demo is fine; try to have each person talk about their topic for 1-2 minutes
+  * 12-minute presentation at most so there is time for questions/discussion afterwards
+  * Briefly introduce what has already been done (from last semester)
+  * Also include plans for next two sprints/demos and the final product
+* Don't forget to have a sprint retrospective after the demo as well
+* Gabi: Worked more on fleshing out an algorithm to present for the demo
+* Gardar: More work done on the UI (getting circle view together)
+* Harrison: confirmed we can parse JSON files and started working on that
+* Jason: working on Twitter auth and started pulling messages; only gives user IDs instead of usernames
+* Lizzy: SRS/SDS main focus, looking back at them and getting research updated; start looking at test plan
+
 **02/19/2021 Sprint 1 Organization Demo**
 
 **Deciding What Data To Use**
