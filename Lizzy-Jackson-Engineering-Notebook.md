@@ -171,3 +171,11 @@ Date: 2/18/2021
 Time: 11:45-12:45
  * Finalized edits in the SDS for V1 submittal today
  * Worked with team to decide on what to include and make notes for what should be added in later on after research and design pieces are finalized
+
+Date: 2/19/2021
+Time: 3:00-3:45
+ * Team meeting (in person) to discuss product backlog, begin discussing sprint demo for 2/25, future plan for project
+
+Date: 2/23/2021
+Time: 2:20-3:00
+ * Team meeting, figured out exactly what needs to go onto the sprint demo, discussed who will discuss certain parts on the presentation, created presentation in Teams
