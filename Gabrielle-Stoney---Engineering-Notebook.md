@@ -14,7 +14,7 @@ Gabrielle Stoney's Engineering Notebook.
 * Set up weekly meetings on Tuesdays at 9am to discuss developments on the algorithm. 
 
 **SDD Document Changes 02/18/2021**
-*Made changes to the SDD document. 
+* Made changes to the SDD document. 
 
 **SDD Document Changes 02/17/2021**
 * Made changes to SDD document
