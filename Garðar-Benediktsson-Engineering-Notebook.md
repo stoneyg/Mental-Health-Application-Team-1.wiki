@@ -1,6 +1,13 @@
+02/24/21
+* Put the final touch on the pop-up as well as finalized the slides for the sprint demo.
+
+02/23/21
+* Started looking at the Main.Storyboard on Gabi's project. Was not very successful at implementing it. Will try again later.
+* Started working on the pop-up for the Xcode project
+
 02/22/21
 * Finished the ShowCircle View
-* Was able to implement everything into my Xcode project besides the Main.Storyboard from Gaby's Xcode project
+* Was able to implement everything into my Xcode project besides the Main.Storyboard from Gabi's Xcode project
 
 02/19/21
 * Worked on implementing the design for ShowCircle View
