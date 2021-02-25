@@ -70,7 +70,10 @@
 **1/24/2021 - Goals Meeting**
 * First general team meeting to evaluate where we left last semester and goals for this semester. Preparing to discuss plans with Akbas.
 
-### Start of Semester 2 ^
+
+### Fall Semester
+<details>
+  <summary> Previous Semester Content (click to expand)</summary>
 
 **11/30/2020 - Final Documentation Work**
 * Worked with team on SRS, SDS and Test plan.
@@ -191,4 +194,4 @@ Strong, Medium, Low (5, 15, 30)
      >Used Journal http://jasss.soc.surrey.ac.uk/15/1/3.html  
      >Tested and researched java implementation of journal  
 
-### Start of Semester 1 ^
+</details>
