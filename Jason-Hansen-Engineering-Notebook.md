@@ -1,3 +1,77 @@
+**2/25/2021 - Sprint 1 Demo**
+
+**2/23/2021 - Standup Meeting**
+* Got Twitters data dump to compare to messages pulled from API. They are the exact same structure.
+
+**2/22/2021 - Swifter Twitter API work**
+* Was able to workout the getDirectMessages function (gives recent messages in reverse-chronological order)
+* Results in messages but no screen names, research into lookup users for getting screen names started
+
+<details>
+  <summary> JSON Print image example (click to expand)</summary>
+
+![](https://imgur.com/5sivdFT.png)
+
+</details>
+
+**2/19/2021 - Team meeting**
+* Begin Demo prep and see where the team is.
+* After meeting was able to get authorization/authentication working for swifter demo app
+> Couldn't work out messages as of yet
+
+<details>
+  <summary> Login Demo gif (click to expand)</summary>
+
+![](https://imgur.com/xfVF01o.gif)
+
+</details>
+
+
+**2/18/2021 - Standup Meeting**
+* Twitter Swifter API testing
+> Got errors with depreciated code, need to look into OAuth process with twitter official development.
+> Joined Twitter official API development thing to get consumer/secret keys for app to work with.
+> Documentation shows support for messages, usernames, contacts etc.
+
+**2/16/2021 - Standup Meeting**
+* Facebook .zip/JSON data was returned today
+* Picked up Twitter API research and got started with Swifter framework's demo project
+
+**2/12/2021 - Got response from last semester group**
+* Most data was pulled from social media websites in JSON form.
+* Looked through the structure of my Instagram JSON/.zip data.
+
+**2/11/2021 - Standup Meeting**
+* API research continues
+* SnapKit by snapchat is focused on posting from another app / does not have ways to read messages or lists of contacts.
+* Begin data requests from multiple websites.
+* Instagram returned JSON/.zip data same day.
+
+**2/10/2021 - Contact other group about API**
+* Ask about getting data through API because most API's seem to limit permissions.
+
+**2/9/2021 - Standup Meeting**
+* Researching data from API's for passive vs downloading data separately.
+
+**2/4/2021 - Standup Meeting**
+* Going Over PBL. Begin data research for Snapchat/WhatsApp.
+* Signed up for Snapchat API development team thing. And twilio for whatsapp. (alternative to business api?)
+
+**2/2/2021 - Standup Meeting + PBL**
+* Switching focus off of ML and more on what data can we get "Systematic information gathering".
+* Discussed PBL creation and tasks
+
+**1/27/2021 - Semester Goals Meeting**
+* Team meeting focused on working out how we move forward starting this sprint.
+
+**1/26/2021 - Standup Meeting**
+* Discussed Machine Learning and wanted outcomes for this semester. Focus on data we can get for ML to work on, based on time periods.
+
+**1/24/2021 - Goals Meeting**
+* First general team meeting to evaluate where we left last semester and goals for this semester. Preparing to discuss plans with Akbas.
+
+### Start of Semester 2 ^
+
 **11/30/2020 - Final Documentation Work**
 * Worked with team on SRS, SDS and Test plan.
 
@@ -116,3 +190,5 @@ Strong, Medium, Low (5, 15, 30)
      >Researched social brain topic  
      >Used Journal http://jasss.soc.surrey.ac.uk/15/1/3.html  
      >Tested and researched java implementation of journal  
+
+### Start of Semester 1 ^
