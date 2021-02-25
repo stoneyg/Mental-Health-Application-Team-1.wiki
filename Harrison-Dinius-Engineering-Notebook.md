@@ -1,6 +1,6 @@
 2/23/21
 
-Added Meeting Notes from the Standup last Thursday.  Started work on my portion of the presentation (just getting my notes together).
+Added Meeting Notes from the Standup last Thursday.  Started work on my portion of the presentation (just getting my notes together).  Also added the meeting notes for today's meeting.
 
 2/22/21
 
