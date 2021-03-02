@@ -1,4 +1,26 @@
-**02/23/2021**
+**02/25/2021 Sprint 1 Retrospective**
+
+* Gardar: We did very solid work on the research ;the demo went very well; he is glad we are just making decisions decisively
+  * Could do better: utilize Zenhub; get weights/estimates sorted out for Burndown chart
+* Gabi: Hates meeting remotely, would like to have more in-person meetings
+  * We started off pretty organized, could use more communication
+* Harrison: Communication is getting better but could still improve; nice to see SCRUM improving
+  * We are on the same page more often
+  * Doing a better job with research so we are poised for full-on implementation this next sprint, compared to last semester
+* Jason: Gardar has been a great SCRUM master
+* Lizzy: We are a lot more flexible/adaptable now for whenever we run into issues, which also stems from better communication
+  * We are meshing together better as a team this semester, but does think communication could stand to improve
+
+**02/25/2021 Sprint 1 Demo**
+
+* Have a slide in the next sprint demo describing what the product owner is going to get at the end of the semester (so if the product owner doesn't like something with the product we can discuss it)
+* Try to give a bit more info about what was done in the first semester next time (separate what was done then from what we did now)
+* Be more specific with which platforms we are grabbing data from
+* Algorithm needs to be given in more laymen terms so someone not familiar with it will know what the formula means
+* The user match screen feels like a dating app to Dr. Akbas; maybe find a better way to describe/show it
+  * Instead of match, just say "Same Person"?
+
+**02/23/2021 Standup Meeting**
 
 * Verification on the Sprint 1 Demo:
   * Talk in terms of the product; so not a slide per person
