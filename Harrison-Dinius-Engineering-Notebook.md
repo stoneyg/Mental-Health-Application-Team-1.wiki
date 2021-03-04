@@ -1,3 +1,7 @@
+3/4/21
+
+Updated what I will be working on this semester as topics in the PBL.  Also spent an hour going over comments on the SRS and addressing them for it's submission today.
+
 3/2/21
 
 Added previous meeting notes and sprint retrospective notes to the wiki.
