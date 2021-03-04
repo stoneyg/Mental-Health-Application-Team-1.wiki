@@ -185,3 +185,15 @@ Time: 4:00-5:30
  * Finished slides for Sprint demo
  * Created sprints in ZenHub to make tracking what tasks are done or need to be done in certain time frames. Should allow for the time to view our product backlog based purely on the sprint we are in currently or have just finished
  * Created documentation issues to be completed in Sprint 1, 2, & 3
+
+Date: 3/2/2021
+Time: 2:20-3:00
+ * Team meeting, sprint retrospective and plans for future work
+
+Date: 3/4/2021
+Time: 11:00-2:00
+ * worked on SRS V2 concerning feedback, fixed requirements, added new requirements, added in use case diagram created by Gabi
+
+Date: 3/4/2021
+Time: 2:20-3:00
+ * Team meeting, went over feedback for SRS V1 and how to handle sprints allocation in Zenhub, discussed sprint burndown chart
