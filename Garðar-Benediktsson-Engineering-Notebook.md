@@ -1,3 +1,14 @@
+03/03/21
+* Looked into Sprints in Zenhub and what was best to use to create a good burndownchart for us this sprint
+* Laid out a rough plan for the rest of the semester. What we want to show for sprint 2 and for the final demo
+
+03/02/21
+* Had our Sprint planning meeting. Went well.
+
+02/25/21
+* Presented the sprint demo. Went really well
+* Had our retrospective meeting. Was an effective meeting.
+
 02/24/21
 * Put the final touch on the pop-up as well as finalized the slides for the sprint demo.
 
