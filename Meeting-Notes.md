@@ -1,3 +1,34 @@
+**03/4/2021 Standup Meeting**
+
+* Gardar: Going to work on the weights UI
+* Gabi: add trust increment, take data from JSON flow into algorithm, have adjustable weights affect the algorithm
+* Jason: work on pulling usernames and parsing data from Twitter API to send to algorithm
+* Lizzy: working on finishing up the SRS V2 right away because of late feedback
+  * We can submit SRS V2 later tonight
+* Harrison: Parsing Facebook data and establish master contact list
+* We do have a burndown chart established now and properly working for the sprint
+
+**03/2/2021 Sprint 2 Kick-off Meeting**
+
+* Estimates will be on scale of 1-5, from easy to hardest task
+* Create our tasks in Zenhub by the end of the day
+* Likes, comments, DMs, will be parsed from Facebook and Twitter; sent to algorithm for calculation
+  * We can implement the file import via putting it in with the project files
+  * Have an "iffy" way of handling the import for this sprint, try to get it smoother for the final demo
+* Rename block number to block contact
+* Negative interactions won't be survey based but instead just calculate in the probability/likelihood of their occurrence
+
+**03/2/2021 Sprint Standup Meeting**
+
+* Getting backlog sorted after the meeting
+* Gardar: Going to work more on the UI
+* Jason: Work more with JSON stuff for Twitter and pull data from it
+* Harrison: Parse data from Facebook JSON files
+* Gabi: Working more on the algorithm and it's implementation (Don't spend too much time on weights)
+* Lizzy: Working on V2 of SRS and SDS, then start on test plan using feedback from last semester
+
+***
+
 **02/25/2021 Sprint 1 Retrospective**
 
 * Gardar: We did very solid work on the research ;the demo went very well; he is glad we are just making decisions decisively
