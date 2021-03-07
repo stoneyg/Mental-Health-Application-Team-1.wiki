@@ -1,3 +1,7 @@
+3/7/21
+
+Added meeting notes from 3/2 (including kickoff meeting) and 3/4.  Also met with Gabi and Jason this morning for a little over twenty minutes to get a better grasp of what data is being pulled from JSON files and how we are going to handle it.  Specifically we found out that it looks like the social media platforms connect everything through phone number, so that will likely end up being our key (as we are assuming friends you are in contact with are added in your phone contacts, or on Facebook).  Also determined we need to ask Dr. Akbas, as the customer, about his preferred method for file upload (just put the files in one location and press a button for app to do it all at once, or have to find and upload the files individually).
+
 3/4/21
 
 Updated what I will be working on this semester as topics in the PBL.  Also spent an hour going over comments on the SRS and addressing them for it's submission today.
