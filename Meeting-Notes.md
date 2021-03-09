@@ -1,3 +1,14 @@
+**03/9/2021 Standup Meeting**
+
+* Dr. Akbas sees a slight disconnect between the sprint retrospective and feedback and what he's reading in the peer evaluations
+  * Don't wait until the end of semester or peer evaluations to solve issues
+  * Your comments on peer evaluations should match up with your category grades
+* Gardar: Going to meet with Gabi to finish getting XCode project imported; put emphasis on test plan due Thursday
+* Gabi: Going to start putting work done on algorithm into code; work with Harrison on implementing JSON parsing
+* Harrison: Working on Facebook JSON parsing; figured out JSON file structure and started coding the method to parse it
+* Lizzy: Work on test plan for Thursday; busy with midterms this week
+* Jason: Figured out the name issue with Twitter, just need to determine how to use the data found moving forward
+
 **03/4/2021 Standup Meeting**
 
 * Gardar: Going to work on the weights UI
