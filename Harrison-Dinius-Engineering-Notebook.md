@@ -1,3 +1,7 @@
+3/9/21
+
+Gave team the rundown on my findings yesterday with regards to the Facebook JSON files and cleared up the assumptions I was making (they were all correct).  Going to prioritize parsing DM data last as it is the most complicated.  Added meeting notes to the wiki.
+
 3/8/21
 
 While working on figuring out how to parse JSON files, I've run into some potential issues that will need solutions (spent a couple hours on this).  Firstly, the friends.json file only has the friend's name on Facebook and nothing more, no phone number.  Which means we will still need to find some way to connect Facebook with other social media platforms.  As for DMs: they are all saved, yes, but every contact you have a DM history with has that data stored in their own JSON file.  So it may be necessary to have the user upload that entire folder and figure out how to parse that, instead of just having the user upload an individual JSON file for every person they DM on Facebook.  
