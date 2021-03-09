@@ -1,3 +1,9 @@
+03/08/21
+* Kept on working on getting Gabi's part into my Xcode project. I am now down to only fixing the main.storyboard (Plan on meeting with Gabi to sort this out)
+
+03/04/21
+* Finalized my plan for Sprint 2
+
 03/03/21
 * Looked into Sprints in Zenhub and what was best to use to create a good burndownchart for us this sprint
 * Laid out a rough plan for the rest of the semester. What we want to show for sprint 2 and for the final demo
