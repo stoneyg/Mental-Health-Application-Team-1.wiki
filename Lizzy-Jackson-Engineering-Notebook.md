@@ -197,3 +197,12 @@ Time: 11:00-2:00
 Date: 3/4/2021
 Time: 2:20-3:00
  * Team meeting, went over feedback for SRS V1 and how to handle sprints allocation in Zenhub, discussed sprint burndown chart
+
+Date: 3/8/2021
+Time: 2:00-3:00
+ * Reviewed test plan, added comments for change and edits, began creating version for submittal
+
+Date: 3/11/2021
+Time: 12:45-2:30
+ * Team meeting, went over changes in test plan
+ * Finished version on test plan to submit, discussed some changes that will come to the test plan in the future
