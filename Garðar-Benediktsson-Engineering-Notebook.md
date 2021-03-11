@@ -1,3 +1,9 @@
+03/10/21
+* Helped with The test plan. Corrected a couple of things that have changed since last semester and added a few test cases.
+
+03/09/21
+* Worked on displaying each circle as a pop-up to better show each circle
+
 03/08/21
 * Kept on working on getting Gabi's part into my Xcode project. I am now down to only fixing the main.storyboard (Plan on meeting with Gabi to sort this out)
 
