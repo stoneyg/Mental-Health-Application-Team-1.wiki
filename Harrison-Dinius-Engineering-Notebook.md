@@ -1,3 +1,7 @@
+3/11/21
+
+Only had about an hour to spend working on the parsing program due to something popping up, but I am getting a grasp on JSON parsing with Swift and expect to finish some simple code for Facebook's likes/reactions JSON sometime tomorrow, at which I will then work on sharing with Gabi to see about implementing it with the algorithm.
+
 3/9/21
 
 Gave team the rundown on my findings yesterday with regards to the Facebook JSON files and cleared up the assumptions I was making (they were all correct).  Going to prioritize parsing DM data last as it is the most complicated.  Added meeting notes to the wiki.
