@@ -1,3 +1,12 @@
+**03/11/2021 Standup Meeting**
+
+* Gardar: Planned a meeting with Gabi to get XCode project running on his computer; working on displaying trust circles
+* Jason: Investigated tweets/likes, and looking into testing
+* Lizzy: Look back at SRS/SDS, prepare for upcoming sprint demo
+* Gabi: Started implementing algorithm into XCode, work with Gardar and Harrison to integrate their work
+* Harrison: Finishing up Facebook Likes JSON parsing, next step is feeding output into algorithm
+* Dr. Akbas wants to remind us test plan is very important this semester, so we need to be thorough with it
+
 **03/9/2021 Standup Meeting**
 
 * Dr. Akbas sees a slight disconnect between the sprint retrospective and feedback and what he's reading in the peer evaluations
