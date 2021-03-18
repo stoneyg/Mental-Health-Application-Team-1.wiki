@@ -206,3 +206,7 @@ Date: 3/11/2021
 Time: 12:45-2:30
  * Team meeting, went over changes in test plan
  * Finished version on test plan to submit, discussed some changes that will come to the test plan in the future
+
+Date: 3/18/2021
+Time: 2:00-3:00
+ * Team meeting, went over what everyone has been doing, asked Akbas about needing SDS feedback to make V2
