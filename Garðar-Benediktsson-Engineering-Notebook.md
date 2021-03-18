@@ -1,3 +1,12 @@
+03/16/21
+* Worked on how I want to have the BlockContact view look. Have a rough sketch of it
+
+03/14/21
+* Met with Gabi and we went over the whole main.storyboard. Found out what was missing. Waiting on a code snipped from Gabi to finalize the project
+
+03/12/21
+* Kept on working on Gabi's project. Found out a big problem was there was an unconnected button that caused the app to crash.
+
 03/10/21
 * Helped with The test plan. Corrected a couple of things that have changed since last semester and added a few test cases.
 
