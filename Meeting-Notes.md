@@ -1,3 +1,13 @@
+**03/18/2021 Standup Meeting**
+
+* Gardar: Should the non-inner circle(s) just be a list instead of a little circle (because of so many people)?
+  * Dr. Akbas doesn't care much how pretty it is, just keep it readable; like can even just show a number and if you click it a list is shown (no real preference/constraint); just need to be able to see number of people and who they are
+  * Just about done getting XCode project working; design for block contact
+* Jason: Started pulling Twitter data, trying to get it properly formatted
+* Lizzy: Going to work on getting SDS V2 in shape for submission
+* Gabi: Updated algorithm to reflect paper; going to integrate JSON parsing data
+* Harrison: finished first JSON parsing code, the rest of the JSON files should have parsing code finished well in time for the demo; will work Gabi on integration
+
 **03/11/2021 Standup Meeting**
 
 * Gardar: Planned a meeting with Gabi to get XCode project running on his computer; working on displaying trust circles
