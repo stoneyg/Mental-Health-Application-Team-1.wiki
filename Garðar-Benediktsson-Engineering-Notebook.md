@@ -40,7 +40,7 @@
 * Had our Sprint planning meeting. Went well.
 
 
-# Sprint 1 - semester 2 Below
+### Sprint 1 - semester 2 Below
 
 02/25/21
 * Presented the sprint demo. Went really well
