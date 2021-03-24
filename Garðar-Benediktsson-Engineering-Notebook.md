@@ -1,3 +1,16 @@
+03/23/21
+* Did research on how it would be best to display the names in each circle. Found stackviews that look promising
+
+03/22/21
+* The circle view is ready, just needs to be connected to other parts
+
+03/19/21
+* Kept on working on the circle view
+
+03/18/21
+* Worked on how I want to have the Weights view look. Have a rough sketch of it.
+* Worked on displaying all the 3 circles
+
 03/16/21
 * Worked on how I want to have the BlockContact view look. Have a rough sketch of it
 
