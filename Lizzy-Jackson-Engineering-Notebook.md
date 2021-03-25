@@ -207,6 +207,12 @@ Time: 12:45-2:30
  * Team meeting, went over changes in test plan
  * Finished version on test plan to submit, discussed some changes that will come to the test plan in the future
 
-Date: 3/18/2021
-Time: 2:00-3:00
- * Team meeting, went over what everyone has been doing, asked Akbas about needing SDS feedback to make V2
+Date: 3/23/2021
+Time: 12:45-2:30
+ * Team meeting, went over changes in overall project, discussed plans for Sprint 2 demo
+ * Began plans for sprint 2 demo and presentation, finished peer reviews
+
+Date: 3/24/2021
+Time: 8:30-9:20
+ * Edited slides for me (documentation)
+ * Rehearsed for demonstration/presentation on Thursday
