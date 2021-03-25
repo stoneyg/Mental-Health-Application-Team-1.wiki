@@ -1,6 +1,7 @@
 3/24/21
 
-* Spent way too long (over five hours) trying to finish the parsing for replies, which I finally did
+* Spent way too long (over five hours) trying to finish the parsing for replies, which I finally did 
+  * Codeable structures are extremely finnicky, to say the least, if you keep them at default setup; you can add flexibility to them to be less prone to program crashing, which is what I had to figure out
 * I figured out how to give Swift the option to ignore data that it can't decode, as the illegal characters were in the comment text, which we don't need anyway
 * Also put together my slide for the sprint demo tomorrow, as well as adding what will be done next sprint for the final product
 
