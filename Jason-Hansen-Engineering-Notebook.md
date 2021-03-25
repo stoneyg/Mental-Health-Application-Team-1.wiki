@@ -1,3 +1,51 @@
+**3/25/20201 - Sprint 2 Demo**
+* Small tweaks and clean up
+<details>
+  <summary> Swifter/Twitter demo (click to expand)</summary>
+
+![](https://imgur.com/nWjmPyb.gif)
+
+</details>
+
+**3/23/2021 - Reduce requests and remove extra code**
+* Removed the need to lookup both users in message history, only search for the user not using the app
+* Does add one request with new function verifyCredentials to get the app users ID
+* Removing code related to the original swifter demo (timeline fetching, displaying timeline to user, extra views not needed, extra imports etc)
+* Small issues with order of operations again, messages were comparing to user ID from verifyCredentials before user ID was given back
+
+**3/20/2021 - Formatting and testing**
+* Direct messages groups are ignored
+* Shared format with group to ensure formatting is similar to the work with Facebook
+* Started conversion of messages timestamp, currently off by a few months and many years
+
+**3/19/2021 - Using extra twitter users**
+* Created new test specific user to create DM history with 2 different names
+* Pulling messages and favorites with trouble seeing data pulled
+* Each username is creating an extra request for user objects
+* Messages: Sent by _, Sent to _, Time _. (Unix time)
+* Favorites: Original poster _, Time _. (Own format date timestamp)
+
+**3/18/2021 - JSON parse with Swifter**
+* Using print outs of messages and user objects and favorites with jsonviewer.stack.hu, able to see exact structure easily
+* Started loops for information gathering, running into problems with order of operation (prints out data before data is pulled/filled within array)
+* Swifter version relies on if let (variable name) { do stuff } which happens at different times compared to print outs. Some order of operations involved.
+
+**3/14/2021 - JSON parse tests**
+* Attempted using Swift based solutions (strict, needs to know exact JSON format)
+* Looked into Swifter's solution and pulled screennames from favorites
+
+**3/11/2021 - Started Swifter Favorites Testing**
+* Print out whole JSON similar to start of direct messages
+* Decided to finish favorites before messages because screennames and names are included
+
+**3/7/2021 - Swifter Function Tests**
+* Compare the use of swifter functions with own twitter account ID scrubbed from messages JSON
+* lookupUsers vs showUser vs searchUsers
+
+**3/4/2021 - Standup Meeting**
+* Twitter Dev Portal research on Usernames/IDs
+* Compare swifter functions
+
 **2/25/2021 - Sprint 1 Demo**
 
 **2/23/2021 - Standup Meeting**
