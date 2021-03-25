@@ -1,28 +1,67 @@
+3/24/21
+
+* Spent way too long (over five hours) trying to finish the parsing for replies, which I finally did
+* I figured out how to give Swift the option to ignore data that it can't decode, as the illegal characters were in the comment text, which we don't need anyway
+* Also put together my slide for the sprint demo tomorrow, as well as adding what will be done next sprint for the final product
+
+3/23/21
+
+* Spent two and a half hours working on the JSON parsing code; encountered and issue where there are symbols Swift won't accept (namely "\") because it doesn't like Unicode
+* Met up with Gabi in-person after one of our classes to answer some questions about my code, to help with integration of it into the algorithm
+
+3/20/21
+
+* Spent an hour starting JSON parsing for the comments/replies data, which is also stored in it's own JSON file
+* Structure is similar to that of the reactions, but not the exact same
+
+3/18/21
+
+* Finished JSON parsing for Facebook reactions (likes, etc.), sent to Gabi for integration
+* Added meeting notes
+
+3/16/21
+
+* No class today, spent another couple hours working on JSON parsing, finally figured out the structure and how to implement it
+* Now I need to take into account all of the different cases encountered for finding the "author's" name (different wordings)
+
+3/13/21
+
+* Spent just shy of two hours working on JSON parsing, learning the facets of the Codeable structure to implement it
+
 3/11/21
 
-Only had about an hour to spend working on the parsing program due to something popping up, but I am getting a grasp on JSON parsing with Swift and expect to finish some simple code for Facebook's likes/reactions JSON sometime tomorrow, at which I will then work on sharing with Gabi to see about implementing it with the algorithm.
+* Spent an hour to continue learning JSON parsing in Swift, hoping to finish parsing Facebook's likes/reactions JSON sometime tomorrow
+* Next step is to send it to Gabi and help with integrating it to feed output to the algorithm
 
 3/9/21
 
-Gave team the rundown on my findings yesterday with regards to the Facebook JSON files and cleared up the assumptions I was making (they were all correct).  Going to prioritize parsing DM data last as it is the most complicated.  Added meeting notes to the wiki.
+* Gave team the rundown on my findings yesterday with regards to the Facebook JSON files and cleared up the assumptions I was making (they were all correct)
+* Going to prioritize parsing DM data last as it is the most complicated; also added meeting notes to the wiki
 
 3/8/21
 
-While working on figuring out how to parse JSON files, I've run into some potential issues that will need solutions (spent a couple hours on this).  Firstly, the friends.json file only has the friend's name on Facebook and nothing more, no phone number.  Which means we will still need to find some way to connect Facebook with other social media platforms.  As for DMs: they are all saved, yes, but every contact you have a DM history with has that data stored in their own JSON file.  So it may be necessary to have the user upload that entire folder and figure out how to parse that, instead of just having the user upload an individual JSON file for every person they DM on Facebook.  
-
-Pulling likes on posts should not be too difficult, as every comment/post like is saved in a single JSON file.  The user whose post is being liked is not clearly displayed in it's own field, but rather in the "title" of each reaction.  Which just means some additional cleansing has to done to obtain the person's name.  Because this includes friends and pages posts/comments, I'm assuming we'll only be saving the data if we find that person registered as a friend/contact.  Comments are handled pretty much the exact same way as likes, so when one of those are figured out the other is done as well (and I mean the formatting of the two is identical).
+* Ran into some issues while starting research on parsing JSON files in swift
+* Firstly, the friends.json file only has the friend's name on Facebook and nothing more, no phone number (so it will have to connect contacts to master list some other way)
+* Every DM is saved in a separate folder for each contact, rather than all of them in a single JSON file, which means I may need to learn how to navigate folders too, if we decide to keep DM's for Facebook in
+* Likes are stored in a single JSON file, so shouldn't be difficult to obtain them
+   * The user who is being liked is not stored in it's own field, but rather in the "title" describing each reaction, so additional cleansing must be done to obtain the name
+* Comments are handled pretty much the same way as likes, so once I finish likes the other shouldn't be too hard to figure out
 
 3/7/21
 
-Added meeting notes from 3/2 (including kickoff meeting) and 3/4.  Also met with Gabi and Jason this morning for a little over twenty minutes to get a better grasp of what data is being pulled from JSON files and how we are going to handle it.  Specifically we found out that it looks like the social media platforms connect everything through phone number, so that will likely end up being our key (as we are assuming friends you are in contact with are added in your phone contacts, or on Facebook).  Also determined we need to ask Dr. Akbas, as the customer, about his preferred method for file upload (just put the files in one location and press a button for app to do it all at once, or have to find and upload the files individually).
+* Added meeting notes from 3/2 (including kickoff meeting) and 3/4
+* Met with Gabi and Jason this morning for a little over twenty minutes to get a better grasp of what data is being pulled from JSON files and how we are going to handle it
+  * We found out that it looks like the social media platforms connect everything through phone number, so that will likely end up being our key (as we are assuming friends you are in contact with are added in your phone contacts, or on Facebook)  
+  * Also determined we need to ask Dr. Akbas, as the customer, about his preferred method for file upload (just put the files in one location and press a button for app to do it all at once, or have to find and upload the files individually)
 
 3/4/21
 
-Updated what I will be working on this semester as topics in the PBL.  Also spent an hour going over comments on the SRS and addressing them for it's submission today.
+* Updated what I will be working on this semester as topics in the PBL.  
+* Also spent an hour going over comments on the SRS and addressing them for it's submission today
 
 3/2/21
 
-Added previous meeting notes and sprint retrospective notes to the wiki.
+* Added previous meeting notes and sprint retrospective notes to the wiki
 
 2/23/21
 
