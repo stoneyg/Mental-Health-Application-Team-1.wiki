@@ -1,5 +1,8 @@
 ### Sprint 2 - semester 2 Below
 
+03/24/21
+* Put the final touch on everything for the Demo. 
+* Created the demo video. Made the slides.
 
 03/23/21
 * Did research on how it would be best to display the names in each circle. Found stackviews that look promising
