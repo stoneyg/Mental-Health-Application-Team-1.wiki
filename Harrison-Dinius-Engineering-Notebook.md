@@ -8,7 +8,7 @@
 
 3/23/21
 
-* Spent two and a half hours working on the JSON parsing code; encountered and issue where there are symbols Swift won't accept (namely "\") because it doesn't like Unicode
+* Spent two and a half hours working on the JSON parsing code; encountered and issue where there are symbols Swift won't accept (namely "\\") because it doesn't like Unicode
 * Met up with Gabi in-person after one of our classes to answer some questions about my code, to help with integration of it into the algorithm
 
 3/20/21
