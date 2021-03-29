@@ -1,3 +1,6 @@
+03/29/21
+* Had our Sprint Retrospective Meeting. Very effective meeting
+
 ### Sprint 2 - semester 2 Below
 
 03/24/21
