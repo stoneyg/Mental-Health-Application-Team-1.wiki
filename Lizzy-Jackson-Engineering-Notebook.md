@@ -216,3 +216,7 @@ Date: 3/24/2021
 Time: 8:30-9:20
  * Edited slides for me (documentation)
  * Rehearsed for demonstration/presentation on Thursday
+
+Date: 3/29/2021
+Time: 5:00-5:45
+ * Retrospective meeting with team, discussed previous accomplishments and what we want to do moving forward
