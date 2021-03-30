@@ -1,10 +1,51 @@
 Gabrielle Stoney's Engineering Notebook. 
 
+**Completed Sprint 2 Demo Slides 03/25/2021**
+* Added my slides for the Sprint 2 demo. 
+
+**Finished section of code for demo 03/24/2021**
+* Worked on a simple Bubble Sort algorithm  to make sure we print out the people with the highest trust values in right order. 
+
+**Meet with Harrison & Implement JSON File 03/23/2021**
+* Met with Harrison to discuss what information is recorded when he pulled data from the JSON file. 
+* Finish working on updating the list properly with the right information. 
+
+**Work on implementing JSON with algorithm 03/22/2021**
+* Integrated the JSON reading file from Harrison and ran into the issue of what information was being recorded. 
+* Set up a meeting with Harrison to go over his code. 
+* Coded the set up on how to save the information for each contact and then updating instructions on if a contact's name is already in the list. 
+
+**Meeting with Dr. Akbas 03/19/2021**
+* Discussed with Dr. Akbas about instead of calculating the algorithm at the end for each person, I will have to do it dynamically to account for the difference in trust values for each interaction. 
+* We understood that the t+1 value will be different for each person since not every interaction will happen in the same time frame. 
+
+**Got JSON File from Harrison 03/17/2021**
+* Harrison sent me the JSON file for reading the reactions from Facebook. 
+* Looked over the code and figured that I have to send the data after every time we found a contact to either add the name or update the contacts information to the created list. 
+* Messaged Dr. Akbas about meeting to make sure we are on the same page on how the data is read. 
+
 **Meeting With Gardar 03/14/2021**
 * Helped Gardar with understanding my code. 
 * Realized that we were missing CSV writing portion and determined that I will be writing it in on my computer and will make sure that it will implemented together. 
 
+**Test Plan Update 03/10/2021**
+* Changed how the algorithm is to be tested in Test Plan
+* Made changes to the documents that were suggested by Dr. Akbas and David. 
 
+**Worked on Algorithm 03/09/2021**
+* Made functions for the trust increase portion of the algorithm. 
+* Added a weights section for when we have multiple forms of social media data
+
+**Met with Jason and Harrison 03/07/2021**
+* Wanted to  go over the progress of getting JSON file reading
+* Wanted to make sure we were all on the same page of what information from the JSON files was needed for the algorithm
+* Wanted to ask Akbas if he had a preference on the JSON file upload. 
+* Came to the conclusion that we may be able to link contacts through the different social media networks via phone number as it is saved in the JSON file. 
+
+**SRS Document 03/04/2021**
+* Received feedback on the SRS and edited any suggestions the professor and David gave us. 
+
+***
 
 **Prepared slides for Sprint 1 Demo 02/24/2021**
 * Prepared slides for the algorithm portion of the demo. 
