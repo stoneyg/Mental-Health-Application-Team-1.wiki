@@ -1,3 +1,15 @@
+**3/29/2021 Sprint 2 Retrospective Meeting**
+
+* Harrison: Good communication, always knew what people were doing; we pretty much finally fulfilled most of our goals for the sprint; would have been nice to get integration done
+  * Ask for feedback ASAP on documents we turned in
+* Jason: Feels like a week was lost to midterms, but otherwise we accomplished what we wanted to this sprint
+* Lizzy: Solid communication between us all; downside was everyone getting really busy with midterms (tests, projects, etc.)
+* Gabi: We did a good job this sprint, and hit most of our goals this sprint; didn't see many downsides this sprint, aside from integration (we should start sooner) and feedback on documentation
+* Gardar: We did a great job working on the project but we weren't able to merge it in time
+  * We need to use the MILESTONE tag in the Zenhub and do better to stay on top of that throughout the semester
+  * Also agrees it was unfortunate to lose so much time at the end of the sprint to midterms; we should do more work earlier in the semester regarding integration so we can account for that end of semester stress
+  * Have some in-person meetings to go over integration of our components
+
 **03/18/2021 Standup Meeting**
 
 * Gardar: Should the non-inner circle(s) just be a list instead of a little circle (because of so many people)?
