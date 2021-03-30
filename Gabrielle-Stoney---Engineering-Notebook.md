@@ -1,5 +1,11 @@
 Gabrielle Stoney's Engineering Notebook. 
 
+**Meeting With Gardar 03/14/2021**
+* Helped Gardar with understanding my code. 
+* Realized that we were missing CSV writing portion and determined that I will be writing it in on my computer and will make sure that it will implemented together. 
+
+
+
 **Prepared slides for Sprint 1 Demo 02/24/2021**
 * Prepared slides for the algorithm portion of the demo. 
 
