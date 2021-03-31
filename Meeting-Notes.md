@@ -1,3 +1,21 @@
+**3/30/2021 Sprint 3 Standup Meeting**
+
+* Don't forget we are presenting to everyone, so do not assume people know anything about our project (the background, it's goal/primary functions, etc.)
+* Gave a summary of the ups and downs we discussed in our sprint retrospective meeting
+* Burn down chart looks solid, but will be much improved upon in this sprint
+* We need to be very clear on what we will have by the end of this sprint/project
+	* We need to specify exactly what interfaces will be done, what they will do/how they will be interacted *ith, the algorithm being used, what data sources are being used
+	- Doesn't need to be a full document, even just bullet points would be good
+* We should establish something of a timeline for ourselves (when we want to be finished with coding), so there's time for any issues we run into at the end before the final demo
+First tasks for the Sprint:
+* Gabi: Meeting with everyone to go over their components and integrate them together
+* Jason: helping with integration, as well as cleaning up his code
+* Lizzy: Look at feedback from this semester and last semester and get the documents into shape so that they are clear and stand on their own as a thorough description of the product
+* Harrison: Finish integrating what I did last semester, and starting the master contact list (primarily pulling user's phone contacts and saving to the reference file)
+* Gardar: Get the UI into final shape for the demo (more pleasing to the eye and adding full functionality to each view)
+
+***
+
 **3/29/2021 Sprint 2 Retrospective Meeting**
 
 * Harrison: Good communication, always knew what people were doing; we pretty much finally fulfilled most of our goals for the sprint; would have been nice to get integration done
