@@ -1,3 +1,17 @@
+**3/31/2021 Sprint 3 Goals/Planning Meeting**
+
+Individual Goals:
+* Harrison: Create master contact list for all social media platforms, block contact feature to remove contacts from list; matching contacts is a stretch goal
+* Gabi: Integrate data parsing, display list of people in circles, matching contact list with the circles
+* Jason: Integrate Twitter functionality (with algorithm and into it's view)
+* Gardar: Help everyone by linking the views (UI) with the backend functionality everyone else is working on
+
+Views:
+* Block Contact View: Shows a list of the user's contacts, they scroll through and find the user they want to block
+* Weights View: User can set weights for the algorithm
+* Circles View: Calculates the user's circles and displays them
+* Twitter View: User connects their Twitter account to the app
+
 **3/30/2021 Sprint 3 Standup Meeting**
 
 * Don't forget we are presenting to everyone, so do not assume people know anything about our project (the background, it's goal/primary functions, etc.)
