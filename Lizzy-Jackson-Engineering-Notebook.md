@@ -220,3 +220,7 @@ Time: 8:30-9:20
 Date: 3/29/2021
 Time: 5:00-5:45
  * Retrospective meeting with team, discussed previous accomplishments and what we want to do moving forward
+
+Date: 3/31/2021
+Time: 7:30-8:00
+ * Meeting to discuss goals for last sprint and what needs to be done
