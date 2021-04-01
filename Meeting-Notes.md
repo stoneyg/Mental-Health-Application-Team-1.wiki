@@ -1,3 +1,17 @@
+**4/1/2021 Standup Meeting**
+
+Notes from Dr. Akbas:
+* We need to add a notification or view that tells the user what JSON files to upload and where (for Facebook specifically)
+* If at a future point in time you want to then rescan the circles, you need to re-download your JSON files and have them get parsed again
+	* We need to clearly point out to the user that whenever they want to update their circles, they must reupload the JSON files
+
+Individual Updates:
+* Gabi: add time component to algorithm, work with Gardar and Jason to connect their views to the algorithm backend
+* Lizzy: Update the SRS and SDS to be ready for final submission
+* Jason: Work with Gabi and Gardar to integrate Twitter; look at using Swifter framework in a full project; test with a larger set of data
+* Gardar: Work with everyone to connect all the backend work done with the UI views (Storyboard) Gardar has created in his project (his will serve as the single project)
+* Harrison: Create master contact list to match contacts across media platforms, then add block contact feature
+
 **3/31/2021 Sprint 3 Goals/Planning Meeting**
 
 Individual Goals:
