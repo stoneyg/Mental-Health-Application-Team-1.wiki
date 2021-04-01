@@ -202,10 +202,22 @@ Date: 3/8/2021
 Time: 2:00-3:00
  * Reviewed test plan, added comments for change and edits, began creating version for submittal
 
+Date: 3/9/2021
+Time: 2:45-3:00
+ * Stand up meeting
+
 Date: 3/11/2021
 Time: 12:45-2:30
  * Team meeting, went over changes in test plan
  * Finished version on test plan to submit, discussed some changes that will come to the test plan in the future
+
+Date: 3/16/2021
+Time: 12:45-2:30
+ * Stand up meeting
+
+Date: 3/18/2021
+Time: 2:45-3:00
+ * Stand up meeting
 
 Date: 3/23/2021
 Time: 12:45-2:30
@@ -224,3 +236,7 @@ Time: 5:00-5:45
 Date: 3/31/2021
 Time: 7:30-8:00
  * Meeting to discuss goals for last sprint and what needs to be done
+
+Date: 4/1/2021
+Time: 2:45-300
+ * Meeting to discuss goals for last sprint and what needs to be done with Akbas, stand up meeting
