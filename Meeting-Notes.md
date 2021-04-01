@@ -5,6 +5,7 @@ Individual Goals:
 * Gabi: Integrate data parsing, display list of people in circles, matching contact list with the circles
 * Jason: Integrate Twitter functionality (with algorithm and into it's view)
 * Gardar: Help everyone by linking the views (UI) with the backend functionality everyone else is working on
+* Lizzy: Complete final documentation for SRS, SDS, Test Plan
 
 Views:
 * Block Contact View: Shows a list of the user's contacts, they scroll through and find the user they want to block
