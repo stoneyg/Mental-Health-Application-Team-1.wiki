@@ -238,5 +238,13 @@ Time: 7:30-8:00
  * Meeting to discuss goals for last sprint and what needs to be done
 
 Date: 4/1/2021
-Time: 2:45-300
+Time: 2:45-3:00
  * Meeting to discuss goals for last sprint and what needs to be done with Akbas, stand up meeting
+
+Date: 4/6/2021
+Time: 2:45-3:00
+ * Meeting to discuss current state of progress, stand up meeting with Akbas
+
+Date: 4/8/2021
+Time: 2:45-3:00
+ * Meeting to discuss current state of progress, stand up meeting with Akbas
