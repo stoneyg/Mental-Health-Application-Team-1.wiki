@@ -1,3 +1,13 @@
+**4/6/2021 Standup Meeting**
+
+* Gardar: Figuring out how to save values between views/app sessions, and ready to help with integration
+* Gabi: Going to meet with Jason to integrate his part, then add the time element to the algorithm
+* Jason: Figuring out project settings for Swifter, to help with integration
+* Lizzy: Keeping documentation updated and submitting it when needed
+  * We won't be penalized for not addressing "feedback" we didn't receive; we will get feedback before the final version is due
+* Harrison: Rexamined code to pull user contacts from phone, once integration gets started I will work with Gardar on getting contact list hooked up
+* We will give an update on integration progress next week
+
 **4/1/2021 Standup Meeting**
 
 Notes from Dr. Akbas:
