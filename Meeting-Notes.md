@@ -1,3 +1,11 @@
+**4/8/2021 Standup Meeting**
+
+* Gardar: Has not accomplished much since Tuesday
+* Gabi: Meeting with Jason tomorrow to integrate his work into the project
+* Jason: Wrapped up making new project and getting it to work with Swifter
+* Harrison: Did not work on the project since Tuesday
+* Lizzy: Will start looking into SRS/SDS that are due next week
+
 **4/6/2021 Standup Meeting**
 
 * Gardar: Figuring out how to save values between views/app sessions, and ready to help with integration
