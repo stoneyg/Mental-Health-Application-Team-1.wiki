@@ -1,3 +1,12 @@
+**4/13/2021 Standup Meeting**
+
+* Gardar: Waiting on hearing from people to integrate their components, helped Lizzy with documents, going to add a help button
+* Lizzy: Finished up documentation for SRS/SDS
+* Jason: Worked with Gabi to work out some issues with the twitter integration
+* Harrison: Started actually writing the contact code, absolutely going to be finished by the end of the week
+* Gabi could not attend today's meeting as she had an interview
+* We are planning to have the entire final week just for integration and testing, no new code being written
+
 **4/8/2021 Standup Meeting**
 
 * Gardar: Has not accomplished much since Tuesday
