@@ -248,3 +248,11 @@ Time: 2:45-3:00
 Date: 4/8/2021
 Time: 2:45-3:00
  * Meeting to discuss current state of progress, stand up meeting with Akbas
+
+Date: 4/12/2021
+Time: 3:00-4:15
+ * Worked on editing SRS and SDS based off of advice and talking with w/ Akbas. Added in/took away/ moved what was necessary
+
+Date: 4/13/2021
+Time: 11:15-12:45
+ * Completed edits for SDS and SRS version 3 for submission to GitHub
