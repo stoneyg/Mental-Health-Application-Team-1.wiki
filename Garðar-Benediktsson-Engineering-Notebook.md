@@ -1,6 +1,13 @@
 
+
+04/14/21
+* Decided on having a Help Button to explain what needs to be done to use the app. Worked on that
+
 04/12/21
 * Helped out with the final revision of the SRS and SDS
+
+04/5/21
+* Looking into how to transfer storyboards. Setting stuff up for the final integration
 
 03/29/21
 * Had our Sprint Retrospective Meeting. Very effective meeting
