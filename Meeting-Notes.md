@@ -1,3 +1,12 @@
+**4/15/2021 Standup Meeting**
+
+* Gabi: Working on twitter integration and the algorithm
+* Gardar: Adding help button, getting the views ready for eventual integration
+* Lizzy: Got the documents done, will start working on the final test plan version
+* Jason: Did a big twitter test to make sure it follows behavior with a bigger body of data
+* Harrison: Did a little bit of work on the contact list, will finish on Saturday
+* We should aim to have a prototype to show next Tuesday so there is time for feedback, and adjusting the product before the demo
+
 **4/13/2021 Standup Meeting**
 
 * Gardar: Waiting on hearing from people to integrate their components, helped Lizzy with documents, going to add a help button
