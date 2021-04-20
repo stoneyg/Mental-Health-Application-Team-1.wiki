@@ -1,3 +1,21 @@
+**4/20/2021 Standup Meeting**
+
+Team updates:
+* Our team plans to have an integration meeting tomorrow so we can present to Akbas on Thursday for feedback
+* Gabi: Integrating facebook comment parsing, trying to get Jason's work integrated and may have found a solution
+* Gardar: Finished help button, ready to help the team with integration
+* Jason: Ran some tests, on standby to help with integration
+* Lizzy: Helped finish test plan for submission today
+* Harrison: Getting the contact list ready for integration meeting tomorrow
+
+Advice from Dr. Akbas:
+* We should start getting the skeleton of our presentation together, so we can discuss that on Thursday as well
+* Remember, consider this the presentation for the whole semester (not just this sprint), market the product well!
+	* We should strike a balance between the techncial details of the project and work done, and how it ties into the marketing of the product and it's features
+	* Give the most important points first, then when needed give small notes of technical details along the way
+	* Don't want to bore the audience with everything that we did technically
+	* Remember it's not a business class and it shouldn't only be marketing!
+
 **4/15/2021 Standup Meeting**
 
 * Gabi: Working on twitter integration and the algorithm
