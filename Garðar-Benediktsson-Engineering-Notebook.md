@@ -1,4 +1,5 @@
-
+04/18/21
+* Worked on the Help Button
 
 04/14/21
 * Decided on having a Help Button to explain what needs to be done to use the app. Worked on that
