@@ -259,13 +259,18 @@ Time: 11:15-12:45
 
 Date: 4/15/2021
 Time: 2:15-3:50
- * Standup meeting with AKbas, reviewed feedback comments on test plan
+ * Standup meeting with Akbas, reviewed feedback comments on test plan
 
 Date: 4/19/2021
 Time: 7:30-8:30
  * Reviewed both comments made as well as the entire text plan to confirm full accuracy and most up-to-date information
 
-Date: 4/120/2021
+Date: 4/20/2021
 Time: 1:00-3:50
  * Completed edits for Test Plan V3 and uploaded to Github complete
  * Stand up meeting with Akbas
+
+Date: 4/22/2021
+Time: 2:15-3:00
+ * Stand up meeting with team and Akbas
+ * Began addressing final demo presentation
