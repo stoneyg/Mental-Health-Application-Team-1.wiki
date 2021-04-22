@@ -1,3 +1,11 @@
+**4/22/2021 Standup Meeting**
+
+* We showed Dr. Akbas the basic function of the app so far (displaying the innermost circle)
+* The master contact list is mostly finished to filter the data, but must be integrated
+	* This is the same thing with the block number feature
+* The goal is to have the contacts implemented with the algorithm Friday night
+* A hard-deadline is set for Sunday to finish the code, so we can spend all remaining time working on the presentation
+
 **4/20/2021 Standup Meeting**
 
 Team updates:
