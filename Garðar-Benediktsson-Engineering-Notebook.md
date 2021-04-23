@@ -1,3 +1,16 @@
+04/22/21
+* Was able to get the algorithm values to be displayed in the circle
+
+04/21/21
+* Got the algorithm to work and sort properly. Having trouble displaying it in the circles
+
+04/20/21
+* Worked on transferring data between views
+* Integrated Gabi's part in my project
+
+04/19/21
+* Finished the Help Button
+
 04/18/21
 * Worked on the Help Button
 
