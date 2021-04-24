@@ -1,3 +1,6 @@
+04/24/21
+* Now all the circles are displaying the respected values calculated from the algorithm
+
 04/22/21
 * Was able to get the algorithm values to be displayed in the circle
 
