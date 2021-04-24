@@ -5,7 +5,7 @@
 * Was able to get the algorithm values to be displayed in the circle
 
 04/21/21
-* Met with Gabi and Harrison to start on the intergration
+* Met with Gabi and Harrison to start on the integration
 * Got the algorithm to work and sort properly. Having trouble displaying it in the circles
 
 04/20/21
