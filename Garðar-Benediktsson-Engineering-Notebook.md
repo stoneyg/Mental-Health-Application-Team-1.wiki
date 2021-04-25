@@ -1,3 +1,6 @@
+04/25/21
+* Met with Gabi and Harrison and we put everything together
+
 04/24/21
 * Now all the circles are displaying the respected values calculated from the algorithm
 
