@@ -274,3 +274,12 @@ Date: 4/22/2021
 Time: 2:15-3:00
  * Stand up meeting with team and Akbas
  * Began addressing final demo presentation
+
+Date: 4/26/2021
+Time: 12:05-12:45
+ * Team meeting to create final presentation and come up with plan
+ * Created and edited slides for documentation and vision
+
+Date: 4/27/2021
+Time: 2:30-2:45
+ * Final demo/presentation!!!
