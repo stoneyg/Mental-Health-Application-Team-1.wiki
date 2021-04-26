@@ -1,3 +1,7 @@
+04/26/21
+* Patching up some minor bugs in the code
+* Fine tweaking the UI for the presentation
+
 04/25/21
 * Met with Gabi and Harrison and we put everything together
 
