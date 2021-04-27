@@ -1,3 +1,78 @@
+4/26/21
+
+* We had a brief meeting (around half-an-hour) today (online) to work out the presentation
+* Everyone has one or two slides to contribute to, and will rehearse their part to stay on-time
+* I am presenting briefly on the Facebook JSON parsing, and then on the contact management (contact master list and block contact view)
+
+4/25/21
+
+* We met for three hours today in-person to finish what we can (the core functions) of the project
+* Ultimately, we got the master contact list working
+  * Contact matching is strict, requiring identical names to match
+* With Gardar making the UI, I reworked the block contact feature to use text entry instead of a dynamic list
+* The code saves all entered names to an array and then removes any matches it finds from the dictionary
+* During this time, I also created the test sets of data for the Facebook JSONs, because none of us have used Facebook regularly to communicate with friends, using a list of names Gabi gave me
+* Gabi and I also decided to hard-code a dictionary of the master contact list for testing/demo purposes; the code I wrote 100% works, but again this was necessary because we are working in the iPhone simulated environment provided by XCode, and not with a real code
+* Again, we managed to get the core features integrated and working
+  * Twitter works on it's own but not in the main project for some reason, Gabi and Jason have been troubleshooting that for weeks
+  * The weights view had some work done but in the interest of time we gave it lesser priority, and it did not get finished
+
+4/24/21
+
+* Spent several hours repurposing the unfinished block contact code from last semester
+* The goal is to finish this tomorrow morning before Gabi, Gardar, and I meet to integrate everything
+* Only issue I'm running into is dynamically creating the buttons on the list
+
+4/22/21
+
+* We have set a hard deadline to finish all code on Sunday, whatever we finish then is what we will present
+* I will do some work on finalizing basic contact matching for the final in-person meeting on Sunday
+
+4/21/21
+
+* Gabi suggested using a Dictionary for the contact list instead of a CSV file, this changes everything
+* It's a much easier solution than saving to a CSV, relatively speaking
+  * It works like an array disguised as a database, where each entry is a key paired to a value
+  * The key will be the contact name, and the value the trust value calculated by the algorithm
+* We (Gabi, Gardar, and myself) spent over an hour together integrating the code, I rewrote what I had to use a dictionary
+* I shared my code with Gabi and showed her how the dictionary works, so we can use it in the rest of the program
+* We also discussed how the framework for the presentation will look so we can run it by Dr. Akbas tomorrow as well
+
+4/20/21
+
+* Spent over three hours working on the contact list
+* I have it saving to a CSV but the solution will be awful to integrate with the main project
+* We are having an in-person integration meeting tomorrow, I will bring it up with them there
+
+4/15/21
+
+* Took another hour and a half to work on the contact list again
+* Gabi said she could not get her CSV code from last semester to completely work
+* I am now less sure I will be able to adhere to the schedule I set for myself, still aiming to finish it this week
+
+4/10/21
+
+* Spent two hours starting the code for the contact list
+* The plan is to save everything to a CSV file, with help from Gabi's implementation last semester
+* Running into some trouble with iterating through the CSV, examples I've found online are deprecated
+
+4/5/21
+
+* Spent about an hour looking back at my code from last semester that pulls contacts from the user's local phone file
+* I don't remember exactly how all of it works so I need to finish figuring that out
+* I intend to reuse what I can for establishing the master contact list this semester
+
+3/31/21
+
+* Team met for a little under an hour to flesh out the goals for the sprint/rest of the semester
+* I will be prioritizing the master contact list
+* Also going to work on the block contact feature; proper contact matching is an unlikely stretch goal
+
+3/29/21
+
+* Attended our Sprint Retrospective meeting
+* As always we had facets we could improve on, but I felt as a whole we have come a long way since last Fall 
+
 3/24/21
 
 * Spent way too long (over five hours) trying to finish the parsing for replies, which I finally did 
