@@ -1,6 +1,11 @@
+04/27/21
+* Put the final touch on the powerpoint
+* Uploaded the final project as well as the presentation to GitHub
+
 04/26/21
 * Patching up some minor bugs in the code
 * Fine tweaking the UI for the presentation
+* Set up the powerpoint slides for our demo
 
 04/25/21
 * Met with Gabi and Harrison and we put everything together
